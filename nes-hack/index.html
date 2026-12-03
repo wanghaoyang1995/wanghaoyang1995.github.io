@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN" data-pixel-theme="sky">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#e9f6fc">
+  <title>红白机脑洞游戏厅</title>
+  <link rel="stylesheet" href="shared/pixel-theme/theme.css?v=45e6010d15f9">
+</head>
+<body class="home-page">
+  <header class="home-header page-width">
+    <a class="brand" href="index.html" aria-label="红白机脑洞游戏厅首页">
+      <span class="brand-symbol" aria-hidden="true"><i></i></span>
+      <span class="brand-copy"><strong>红白机脑洞游戏厅</strong><small>fc-remix</small></span>
+    </a>
+    <nav aria-label="主导航"><a class="nav-current" href="#games">游戏地图</a><button class="header-random random-game" type="button">随便玩一款 <span aria-hidden="true">↗</span></button></nav>
+  </header>
+
+  <main class="page-width home-main">
+    <section class="sky-hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <span class="hero-kicker"><span aria-hidden="true"></span> 今天也是冒险的好天气</span>
+        <h1 id="hero-title">熟悉的像素，<br>新的冒险<span class="title-dot">。</span></h1>
+        <p>那些熟悉的红白机游戏，<br class="mobile-break">还有意想不到的新玩法。</p>
+        <div class="hero-actions"><a class="primary-link" href="#games">挑一款，出发 <span aria-hidden="true">→</span></a><span class="play-anywhere">电脑 / 手机都能玩</span></div>
+      </div>
+      <div class="map-sign" aria-hidden="true"><span class="little-flag"></span> 下一站，由你决定</div>
+      <span class="hero-coordinate" aria-hidden="true">01 — ADVENTURE STARTS HERE</span>
+    </section>
+
+    <section id="games" class="game-section" aria-labelledby="games-title">
+      <div class="section-heading">
+        <div><p class="section-kicker">PICK YOUR ADVENTURE</p><h2 id="games-title">今天，玩点什么？ <span id="game-total" class="count-badge">…</span></h2></div>
+        <label class="search-box"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 5 5"></path></svg><input id="game-search" type="search" placeholder="找找你想玩的游戏" aria-label="查找游戏" autocomplete="off"><kbd aria-hidden="true">/</kbd></label>
+      </div>
+      <div class="catalog-toolbar"><div id="family-filters" class="family-filters" role="group" aria-label="按游戏系列筛选"><button type="button" class="filter-chip is-active" data-family="">全部游戏</button></div><span id="visible-count" class="visible-count" aria-live="polite"></span></div>
+      <div id="game-list" class="game-grid" role="list" aria-label="游戏列表"><p class="load-message">正在展开游戏地图…</p></div>
+      <p id="empty-state" class="empty-state" hidden>这片地图还没有找到它。换个名字试试？</p>
+      <p id="load-error" class="load-message" role="status" hidden>游戏地图暂时没有展开，请刷新页面重试。</p>
+    </section>
+
+    <footer class="home-footer"><span class="footer-sprout" aria-hidden="true"></span><p>把快乐留在像素里。</p><span>红白机脑洞游戏厅 <i>·</i> fc-remix</span></footer>
+  </main>
+  <script type="module" src="shared/pixel-theme/catalog.js?v=45e6010d15f9"></script>
+</body>
+</html>

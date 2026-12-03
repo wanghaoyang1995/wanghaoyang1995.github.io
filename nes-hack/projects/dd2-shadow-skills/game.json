@@ -1,0 +1,176 @@
+{
+  "id": "dd2-shadow-skills",
+  "version": "0.1.9",
+  "title": "双截龙2 · 气功隐身版",
+  "subtitle": "半透明残影 · 气功波强化 · 原版8倍敌伤",
+  "description": "双击左右隐身与残影诱导，新增气功波，保留双截龙2原关卡和双人模式。",
+  "note": "Enter跳过开场，在原版标题选择单人或双人。双击同一水平移动键（左左／右右）进入约2秒半透明，真身持续可见，原地残影诱导敌人但不能被抓取或附身；隐身步速为基础的1.5倍，命中敌人立即现身，自然到期播放现身动画。Select＋当前朝向的出拳键向前发波，Select＋踢脚键立即转身向后发波。普通波伤害18，有效命中奖励200分；个人分数满20000时使用强化波，伤害72、体积和命中范围2倍、前摇约减半，实际出膛扣自身8点血（原血条半格），血量8点及以下不能使用强化波。保留二代原血条，总血量不变；敌方普通攻击、投射物和抓投伤害为原版8倍。主角与敌人基础步速提高约25%。爬完梯子站稳平台后可使用技能，爬梯、跳跃或坠落中不能发动。两位玩家均可使用技能，2P小键盘需开启Num Lock。",
+  "controls": [
+    {
+      "player": "1P",
+      "label": "移动（双击左／右隐身）",
+      "keys": [
+        "W",
+        "A",
+        "S",
+        "D"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "原版左右拳脚",
+      "keys": [
+        "J",
+        "K"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "选择／技能组合键",
+      "keys": [
+        "ShiftLeft"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "开始／暂停",
+      "keys": [
+        "Enter"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "向左气功波",
+      "keys": [
+        "ShiftLeft",
+        "J"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "向右气功波",
+      "keys": [
+        "ShiftLeft",
+        "K"
+      ]
+    },
+    {
+      "player": "2P",
+      "label": "移动（双击左／右隐身）",
+      "keys": [
+        "ArrowUp",
+        "ArrowLeft",
+        "ArrowDown",
+        "ArrowRight"
+      ]
+    },
+    {
+      "player": "2P",
+      "label": "原版左右拳脚",
+      "keys": [
+        "Numpad2",
+        "Numpad3"
+      ]
+    },
+    {
+      "player": "2P",
+      "label": "选择／技能组合键",
+      "keys": [
+        "Numpad8"
+      ]
+    },
+    {
+      "player": "2P",
+      "label": "开始／暂停",
+      "keys": [
+        "Numpad9"
+      ]
+    },
+    {
+      "player": "2P",
+      "label": "向左气功波",
+      "keys": [
+        "Numpad8",
+        "Numpad2"
+      ]
+    },
+    {
+      "player": "2P",
+      "label": "向右气功波",
+      "keys": [
+        "Numpad8",
+        "Numpad3"
+      ]
+    }
+  ],
+  "controllerBindings": [
+    {
+      "port": 0,
+      "Up": [
+        "KeyW"
+      ],
+      "Down": [
+        "KeyS"
+      ],
+      "Left": [
+        "KeyA"
+      ],
+      "Right": [
+        "KeyD"
+      ],
+      "B": [
+        "KeyJ"
+      ],
+      "A": [
+        "KeyK"
+      ],
+      "Select": [
+        "ShiftLeft"
+      ],
+      "Start": [
+        "Enter"
+      ]
+    },
+    {
+      "port": 1,
+      "Up": [
+        "ArrowUp"
+      ],
+      "Down": [
+        "ArrowDown"
+      ],
+      "Left": [
+        "ArrowLeft"
+      ],
+      "Right": [
+        "ArrowRight"
+      ],
+      "B": [
+        "Numpad2"
+      ],
+      "A": [
+        "Numpad3"
+      ],
+      "Select": [
+        "Numpad8"
+      ],
+      "Start": [
+        "Numpad9"
+      ]
+    }
+  ],
+  "schemaVersion": 1,
+  "rom": "game.nes",
+  "romSha256": "0d2d2bd07613848163c7e985dba66c07ca445f955bd65174578347f7e628272b",
+  "lua": "game.07f5f9fa6beb.lua",
+  "sourceSha256": "c3b65a88494354d09bce58632e408d082eb0c25f6b64b84379e4fdd742a268cc",
+  "outputSha256": "07f5f9fa6beb1180444045c8cae943a699e41f276e5f3a1adf6b29929131153c",
+  "obfuscation": {
+    "tool": "nes-hack-lua-obfuscate",
+    "version": "1.0.0",
+    "profile": "local-rename-v1",
+    "seed": "deterministic"
+  },
+  "sharedVersion": "06800195c8e3",
+  "family": "双截龙2"
+}

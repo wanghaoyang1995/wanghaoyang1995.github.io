@@ -1,0 +1,123 @@
+{
+  "id": "dd2-final-fight",
+  "version": "0.10.0",
+  "title": "双截龙2 · 快打旋风版",
+  "family": "双截龙2",
+  "subtitle": "三角色切换 · 一万分解锁专属技能",
+  "description": "Cody、Guy、Haggar 原作动作移植，加入气功波、横扫腿与向前飞扑，保留双截龙2关卡。",
+  "note": "选择单人游戏。方向键或WASD移动，J拳击、K跳跃，空中J飞踢；J＋K发动旋风动作。靠近敌人向前推进可抓人，抓住后原地J抓击、方向＋J背摔、K带人跳。左Shift＋J在站稳且无方向输入时切换Cody→Guy→Haggar。1P分数达到10000后，左Shift＋K释放当前角色特殊技能：Cody气功波32点，命中每敌奖励200分；Guy横扫腿两段8＋16点；Haggar向前飞扑20点，命中提前收招。不使用经验成长机制，新技能不扣分或自伤。原J＋K旋风首次命中扣自身8点血。敌人伤害及进攻节奏为原版1.5倍。Enter开始／暂停；技能与切换忙碌时不缓存，按住不会连发。",
+  "controls": [
+    {
+      "player": "1P",
+      "label": "移动",
+      "keys": [
+        "W",
+        "A",
+        "S",
+        "D",
+        "ArrowUp",
+        "ArrowLeft",
+        "ArrowDown",
+        "ArrowRight"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "拳击／空中飞踢／抓击",
+      "keys": [
+        "J"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "跳跃／带人跳",
+      "keys": [
+        "K"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "旋风动作",
+      "keys": [
+        "J",
+        "K"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "选择／技能组合键",
+      "keys": [
+        "ShiftLeft"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "切换角色（站稳）",
+      "keys": [
+        "ShiftLeft",
+        "J"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "特殊技能（10000分解锁）",
+      "keys": [
+        "ShiftLeft",
+        "K"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "开始／暂停",
+      "keys": [
+        "Enter"
+      ]
+    }
+  ],
+  "controllerBindings": [
+    {
+      "port": 0,
+      "Up": [
+        "KeyW",
+        "ArrowUp"
+      ],
+      "Down": [
+        "KeyS",
+        "ArrowDown"
+      ],
+      "Left": [
+        "KeyA",
+        "ArrowLeft"
+      ],
+      "Right": [
+        "KeyD",
+        "ArrowRight"
+      ],
+      "B": [
+        "KeyJ"
+      ],
+      "A": [
+        "KeyK"
+      ],
+      "Select": [
+        "ShiftLeft"
+      ],
+      "Start": [
+        "Enter"
+      ]
+    }
+  ],
+  "schemaVersion": 1,
+  "rom": "game.nes",
+  "romSha256": "0d2d2bd07613848163c7e985dba66c07ca445f955bd65174578347f7e628272b",
+  "lua": "game.7f472d5efb9f.lua",
+  "sourceSha256": "89ed19f5c96f7cf0949ddc496f61861d678404434e6428a4144509a02bdbda79",
+  "outputSha256": "7f472d5efb9f9cd28c6a621bd086b1edd934a5d68ca0ff3d03efc18474599172",
+  "obfuscation": {
+    "tool": "nes-hack-lua-obfuscate",
+    "version": "1.0.0",
+    "profile": "local-rename-v1",
+    "seed": "deterministic"
+  },
+  "sharedVersion": "06800195c8e3"
+}

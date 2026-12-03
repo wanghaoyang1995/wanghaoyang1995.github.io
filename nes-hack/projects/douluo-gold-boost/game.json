@@ -1,0 +1,95 @@
+{
+  "id": "douluo-gold-boost",
+  "version": "0.1.3",
+  "title": "斗罗童子-打金强化版",
+  "family": "三目童子",
+  "subtitle": "三形态切换 · 金币强化 · 无限购命",
+  "description": "完整三目童子关卡中的魂斗罗、原三目童子和沙罗曼蛇三形态。金币可打至5000，命数可反复购买，金币溢出自动兑换命数。",
+  "note": "Enter 开始／暂停，WASD 或方向键移动，J 射击，K 跳跃／商店购买，左 Shift＋J 切换角色。组合键松开后才能再切换；商店、暂停和死亡复活中不切换。魂斗罗 N/S 重复按射击，M/L 可按住。飞机无重力自由移动，机头朝右，实体墙地仍阻挡。商店三档弹药共享强化；1UP、鸟、回血均补1命并可反复购买。初始6命，左下六格条循环显示，LIFE与金币同行；四位命数完整显示，更大数用K/M等简写，实际命数不变，总命数为零才结束。金币每4次有效命中升档，最多5000；满档后还能受击5次，剩3次闪烁。金币超过99990时按5000金币兑换1命，零头保留。本版与单屏《打金币》独立。",
+  "controls": [
+    {
+      "label": "移动／瞄准",
+      "keys": [
+        "W",
+        "A",
+        "S",
+        "D",
+        "ArrowUp",
+        "ArrowDown",
+        "ArrowLeft",
+        "ArrowRight"
+      ]
+    },
+    {
+      "label": "射击",
+      "keys": [
+        "J"
+      ]
+    },
+    {
+      "label": "跳跃／商店购买",
+      "keys": [
+        "K"
+      ]
+    },
+    {
+      "label": "开始／暂停",
+      "keys": [
+        "Enter"
+      ]
+    },
+    {
+      "label": "切换角色（组合键）",
+      "keys": [
+        "ShiftLeft",
+        "J"
+      ]
+    }
+  ],
+  "controllerBindings": [
+    {
+      "port": 0,
+      "Up": [
+        "KeyW",
+        "ArrowUp"
+      ],
+      "Down": [
+        "KeyS",
+        "ArrowDown"
+      ],
+      "Left": [
+        "KeyA",
+        "ArrowLeft"
+      ],
+      "Right": [
+        "KeyD",
+        "ArrowRight"
+      ],
+      "A": [
+        "KeyK"
+      ],
+      "B": [
+        "KeyJ"
+      ],
+      "Start": [
+        "Enter"
+      ],
+      "Select": [
+        "ShiftLeft"
+      ]
+    }
+  ],
+  "schemaVersion": 1,
+  "rom": "game.nes",
+  "romSha256": "87d10cecf9e2f0419d675a7705b7a797639a751064d02c77f2d77fd862052bfc",
+  "lua": "game.e4c2d3b3bbd1.lua",
+  "sourceSha256": "468e49ec1f20ca6f176e2c86dfd73b199656da29e19bd5d4ffd695bf401fcaaa",
+  "outputSha256": "e4c2d3b3bbd1f08ccd7fd83e48d4647938cfc1a69b627137afdc3f9772f6ad7a",
+  "obfuscation": {
+    "tool": "nes-hack-lua-obfuscate",
+    "version": "1.0.0",
+    "profile": "local-rename-v1",
+    "seed": "deterministic"
+  },
+  "sharedVersion": "06800195c8e3"
+}

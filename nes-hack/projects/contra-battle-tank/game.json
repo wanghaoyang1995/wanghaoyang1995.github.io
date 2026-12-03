@@ -1,0 +1,188 @@
+{
+  "id": "contra-battle-tank",
+  "version": "0.1.3",
+  "title": "魂斗罗 · 坦克版",
+  "subtitle": "蓝红坦克 · 四向自由移动 · 单人 / 本地双人",
+  "description": "八星武器与两档移动加速，死亡降两级，保留魂斗罗原关卡和 Boss。",
+  "note": "标题按左 Shift 选择 1 / 2 PLAYERS，Enter 开始。1P：WASD 移动、J 射击；2P：方向键、小键盘 2 射击（开启 Num Lock）。坦克可四向移动，无需跳跃；可下穿的薄平台可直接穿过，硬墙仍阻挡。拾星可升至8星：0至3星每弹伤害为2/2/2/4；4星两列平行双发，5星三列平行弹，6星三束散弹（总扇面约30度），7星保留6星弹型并强化移动速度，8星五束散弹（总扇面约60度）。4至8星每弹伤害4，发射间隔与3星相同。3至6星移动加速12.5%，7至8星加速25%，死亡后按当前等级切换速度。拾星升级，B 头盔保护，R 加一命；死亡降低两级，最低0星。游戏内暂停用 Enter。触屏为单人，请选择 1 PLAYER。本版暂不支持即时存读档。",
+  "controls": [
+    {
+      "player": "1P",
+      "label": "四向移动",
+      "keys": [
+        "W",
+        "A",
+        "S",
+        "D"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "射击",
+      "keys": [
+        "J"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "保留 A 键（坦克无需跳跃）",
+      "keys": [
+        "K"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "开始 / 游戏内暂停",
+      "keys": [
+        "Enter"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "标题选择单人 / 双人",
+      "keys": [
+        "ShiftLeft"
+      ]
+    },
+    {
+      "player": "2P",
+      "label": "四向移动",
+      "keys": [
+        "ArrowUp",
+        "ArrowLeft",
+        "ArrowDown",
+        "ArrowRight"
+      ]
+    },
+    {
+      "player": "2P",
+      "label": "射击",
+      "keys": [
+        "Numpad2"
+      ]
+    },
+    {
+      "player": "2P",
+      "label": "保留 A 键（坦克无需跳跃）",
+      "keys": [
+        "Numpad3"
+      ]
+    },
+    {
+      "player": "2P",
+      "label": "开始",
+      "keys": [
+        "Numpad9"
+      ]
+    },
+    {
+      "player": "2P",
+      "label": "选择",
+      "keys": [
+        "Numpad8"
+      ]
+    }
+  ],
+  "controllerBindings": [
+    {
+      "port": 0,
+      "Up": [
+        "KeyW"
+      ],
+      "Down": [
+        "KeyS"
+      ],
+      "Left": [
+        "KeyA"
+      ],
+      "Right": [
+        "KeyD"
+      ],
+      "B": [
+        "KeyJ"
+      ],
+      "A": [
+        "KeyK"
+      ],
+      "Start": [
+        "Enter"
+      ],
+      "Select": [
+        "ShiftLeft"
+      ]
+    },
+    {
+      "port": 1,
+      "Up": [
+        "ArrowUp"
+      ],
+      "Down": [
+        "ArrowDown"
+      ],
+      "Left": [
+        "ArrowLeft"
+      ],
+      "Right": [
+        "ArrowRight"
+      ],
+      "B": [
+        "Numpad2"
+      ],
+      "A": [
+        "Numpad3"
+      ],
+      "Start": [
+        "Numpad9"
+      ],
+      "Select": [
+        "Numpad8"
+      ]
+    }
+  ],
+  "touchControls": [
+    {
+      "player": "1P",
+      "label": "四向移动",
+      "keys": [
+        "W",
+        "A",
+        "S",
+        "D"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "射击",
+      "keys": [
+        "J"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "开始 / 游戏内暂停",
+      "keys": [
+        "Enter"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "标题选择单人 / 双人",
+      "keys": [
+        "ShiftLeft"
+      ]
+    }
+  ],
+  "schemaVersion": 1,
+  "rom": "game.nes",
+  "romSha256": "26541a5550ee22deeb3d5484e4a96130219b58cff74d068fb1eb6567fa5e5519",
+  "lua": "game.def33d964acb.lua",
+  "sourceSha256": "58b2151efb3a827c655d425d6121fc9352f6e3f46e4d7c6800b7d5e72faac26d",
+  "outputSha256": "def33d964acb335b87a82e1db7a566d4939a0c6e3d8c912fcab0a3ffcffe4e37",
+  "obfuscation": {
+    "tool": "nes-hack-lua-obfuscate",
+    "version": "1.0.0",
+    "profile": "local-rename-v1",
+    "seed": "deterministic"
+  },
+  "sharedVersion": "06800195c8e3"
+}

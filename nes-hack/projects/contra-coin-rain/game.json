@@ -1,0 +1,99 @@
+{
+  "id": "contra-coin-rain",
+  "version": "0.5.0",
+  "title": "打金币",
+  "family": "三目童子",
+  "subtitle": "计时闯关 · 自定义挑战 · 射击升值",
+  "description": "用魂斗罗 N/M/S 枪射击金币升值，再用身体接取。选择十关计时闯关，或调整弹速、掉落和出现概率进行不限时自定义挑战。",
+  "note": "等待约两秒准备场景。标题用上下或左 Shift 选择模式，Enter／K 确认。自定义设置用上下选项目、左右调整，Enter 在任意项目开始，K 确认开始／返回，J 返回。WASD 或方向键移动／瞄准，按住 J 连射，K 跳跃，下键卧倒。身体接取空中金币；金币落地消失，每4次独立命中升一档，S 同组对同币只计一次。1000金币还能额外受击8次，剩3次闪烁，第8次消失且不加分。拾取 N/M/S 道具换枪。计时闯关从第一关就有横纵来弹，每关达标后仍需存活到计时结束；过关继承枪型和在途己方子弹。自定义挑战不限时，可分别关闭横纵来弹，速度越高飞得越快。最多同时2枚横弹和1枚纵弹，中弹即挑战失败。Enter 暂停／继续；暂停时 J 返回标题。失败后 Enter／K 重试，J 在计时模式回标题、在自定义模式回设置。游戏中左 Shift 不切枪。本版不支持保存中途进度。",
+  "controls": [
+    {
+      "player": "1P",
+      "label": "移动／瞄准；菜单选择／调整",
+      "keys": [
+        "W",
+        "A",
+        "S",
+        "D",
+        "ArrowUp",
+        "ArrowDown",
+        "ArrowLeft",
+        "ArrowRight"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "射击（按住连射）／菜单返回",
+      "keys": [
+        "J"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "跳跃／菜单确认／失败重试",
+      "keys": [
+        "K"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "开始／暂停／继续／失败重试",
+      "keys": [
+        "Enter"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "标题切换挑战模式",
+      "keys": [
+        "ShiftLeft"
+      ]
+    }
+  ],
+  "controllerBindings": [
+    {
+      "port": 0,
+      "Up": [
+        "KeyW",
+        "ArrowUp"
+      ],
+      "Down": [
+        "KeyS",
+        "ArrowDown"
+      ],
+      "Left": [
+        "KeyA",
+        "ArrowLeft"
+      ],
+      "Right": [
+        "KeyD",
+        "ArrowRight"
+      ],
+      "A": [
+        "KeyK"
+      ],
+      "B": [
+        "KeyJ"
+      ],
+      "Start": [
+        "Enter"
+      ],
+      "Select": [
+        "ShiftLeft"
+      ]
+    }
+  ],
+  "schemaVersion": 1,
+  "rom": "game.nes",
+  "romSha256": "87d10cecf9e2f0419d675a7705b7a797639a751064d02c77f2d77fd862052bfc",
+  "lua": "game.227e8b77202e.lua",
+  "sourceSha256": "bd89f3ac4bceb83ae3de18a767a051109acad340d54fab86942a60e9e16784f7",
+  "outputSha256": "227e8b77202ebb9ed089301867fcabb82b647b37a110d240b81be811ed7f0e84",
+  "obfuscation": {
+    "tool": "nes-hack-lua-obfuscate",
+    "version": "1.0.0",
+    "profile": "local-rename-v1",
+    "seed": "deterministic"
+  },
+  "sharedVersion": "06800195c8e3"
+}
