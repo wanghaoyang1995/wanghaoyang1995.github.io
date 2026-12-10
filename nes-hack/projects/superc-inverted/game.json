@@ -1,0 +1,196 @@
+{
+  "id": "superc-inverted",
+  "version": "0.1.1",
+  "title": "魂倒罗2",
+  "family": "魂斗罗2",
+  "subtitle": "反向动作与射击 · 原版关卡 · 单人 / 本地双人",
+  "description": "保留魂斗罗2原版关卡与武器，左右移动与人物朝向相反；地面上下动作互换，空中上下射击反向。",
+  "note": "标题按左 Shift 选择 1 / 2 PLAYERS，Enter 开始。1P：WASD 方向、J 射击、K 跳跃；2P：方向键、小键盘 2 射击、小键盘 3 跳跃（开启 Num Lock）。两名玩家共用反转规则：按右向右走，角色面朝左并向左射击；按左相反。地面上键卧倒，上加射击向上发射；地面下键显示向上瞄准，下加射击按角色朝向从脚边水平发射。横版起跳及下落期间，上加射击向下发射，下加射击向上发射；空中斜向射击也反转上下分量。地面斜向操作保留原斜向瞄准，水平方向反转，动作的上、下显示互换。俯视关八向移动保持原方向，贴图和射击朝相反方向。跳跃与下加跳跃沿用原版。游戏内暂停用 Enter。触屏仅控制 1P，请选择 1 PLAYER。",
+  "controls": [
+    {
+      "player": "1P",
+      "label": "方向 / 反转动作",
+      "keys": [
+        "W",
+        "A",
+        "S",
+        "D"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "射击",
+      "keys": [
+        "J"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "跳跃",
+      "keys": [
+        "K"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "开始 / 游戏内暂停",
+      "keys": [
+        "Enter"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "标题选择单人 / 双人",
+      "keys": [
+        "ShiftLeft"
+      ]
+    },
+    {
+      "player": "2P",
+      "label": "方向 / 反转动作",
+      "keys": [
+        "ArrowUp",
+        "ArrowLeft",
+        "ArrowDown",
+        "ArrowRight"
+      ]
+    },
+    {
+      "player": "2P",
+      "label": "射击",
+      "keys": [
+        "Numpad2"
+      ]
+    },
+    {
+      "player": "2P",
+      "label": "跳跃",
+      "keys": [
+        "Numpad3"
+      ]
+    },
+    {
+      "player": "2P",
+      "label": "开始",
+      "keys": [
+        "Numpad9"
+      ]
+    },
+    {
+      "player": "2P",
+      "label": "选择",
+      "keys": [
+        "Numpad8"
+      ]
+    }
+  ],
+  "controllerBindings": [
+    {
+      "port": 0,
+      "Up": [
+        "KeyW"
+      ],
+      "Down": [
+        "KeyS"
+      ],
+      "Left": [
+        "KeyA"
+      ],
+      "Right": [
+        "KeyD"
+      ],
+      "B": [
+        "KeyJ"
+      ],
+      "A": [
+        "KeyK"
+      ],
+      "Start": [
+        "Enter"
+      ],
+      "Select": [
+        "ShiftLeft"
+      ]
+    },
+    {
+      "port": 1,
+      "Up": [
+        "ArrowUp"
+      ],
+      "Down": [
+        "ArrowDown"
+      ],
+      "Left": [
+        "ArrowLeft"
+      ],
+      "Right": [
+        "ArrowRight"
+      ],
+      "B": [
+        "Numpad2"
+      ],
+      "A": [
+        "Numpad3"
+      ],
+      "Start": [
+        "Numpad9"
+      ],
+      "Select": [
+        "Numpad8"
+      ]
+    }
+  ],
+  "touchControls": [
+    {
+      "player": "1P",
+      "label": "方向 / 反转动作",
+      "keys": [
+        "W",
+        "A",
+        "S",
+        "D"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "射击",
+      "keys": [
+        "J"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "跳跃",
+      "keys": [
+        "K"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "开始 / 游戏内暂停",
+      "keys": [
+        "Enter"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "标题选择单人 / 双人",
+      "keys": [
+        "ShiftLeft"
+      ]
+    }
+  ],
+  "schemaVersion": 1,
+  "rom": "game.nes",
+  "romSha256": "3f47051315209efcd3465f26f07496a5d65a9db88ebe504b5982a81314cd8036",
+  "lua": "game.3410a9751fb1.lua",
+  "sourceSha256": "333dde142a09476c98a92ebc665d711aee279083c1f95e8d30b7b7cb0d342351",
+  "outputSha256": "3410a9751fb114c0719f3633eaca922166a1eca2b465018722273d89433909d7",
+  "obfuscation": {
+    "tool": "nes-hack-lua-obfuscate",
+    "version": "1.0.0",
+    "profile": "local-rename-v1",
+    "seed": "deterministic"
+  },
+  "sharedVersion": "06800195c8e3"
+}

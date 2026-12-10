@@ -1,0 +1,91 @@
+{
+  "id": "castlevania-contra",
+  "version": "0.1.2",
+  "title": "恶魔城1-魂斗罗版",
+  "family": "恶魔城",
+  "subtitle": "魂斗罗主角与枪械 · 红心共享弹药 · 原版关卡",
+  "description": "魂斗罗战士闯恶魔城：每格血是一命，安全原地复活，M/S/L枪共享红心弹药。",
+  "note": "Enter开始及暂停；WASD移动、瞄准和上下楼梯，J射击，K跳跃，左Shift在无限白弹N与保留的有限枪之间切换。保留原版关卡、机关和Boss。每格血是一命，受伤后闪烁复活，优先选择安全落脚点；没有安全落脚点时返回原作检查点。只保留最后拾取的M/S/L枪，三种枪共用右上角0至99发红心弹药；小红心加10、大红心加20。拾取M/S/L会换枪，库存不足30补到30，超过30保留；S每批散弹、L每束多段激光只消耗1发。弹药耗尽自动切回无限白弹N，补弹后可再切回保留的有限枪。R只加快当前枪的弹速，N与有限枪分别记录强化；拾取任何M/S/L道具都会清除两把枪的R强化。有R时道具框图标金色高亮。死亡保留枪、弹药和R；B为闪烁无敌，食物和过关红球仍回复血量。匕首换M、圣水换S、十字换L，斧头和无敌药换B，怀表和鞭升级换R。本网页版不提供即时存读档。",
+  "controls": [
+    {
+      "player": "1P",
+      "label": "移动 / 瞄准 / 上下楼梯",
+      "keys": [
+        "W",
+        "A",
+        "S",
+        "D"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "射击",
+      "keys": [
+        "J"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "跳跃",
+      "keys": [
+        "K"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "切换白弹 / 保留的有限枪",
+      "keys": [
+        "ShiftLeft"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "开始 / 暂停",
+      "keys": [
+        "Enter"
+      ]
+    }
+  ],
+  "controllerBindings": [
+    {
+      "port": 0,
+      "Up": [
+        "KeyW"
+      ],
+      "Down": [
+        "KeyS"
+      ],
+      "Left": [
+        "KeyA"
+      ],
+      "Right": [
+        "KeyD"
+      ],
+      "B": [
+        "KeyJ"
+      ],
+      "A": [
+        "KeyK"
+      ],
+      "Select": [
+        "ShiftLeft"
+      ],
+      "Start": [
+        "Enter"
+      ]
+    }
+  ],
+  "schemaVersion": 1,
+  "rom": "game.nes",
+  "romSha256": "cfae7f26fc382d2619f21090fe07b17e62104576d490a9e12ffdd50568eba73e",
+  "lua": "game.50913da96667.lua",
+  "sourceSha256": "a50ce5024597ed8352b59c0b02d580d71993a173f547a78717ca5520a2bfb9b2",
+  "outputSha256": "50913da966678856624f686aeeb87f15c79ab1a3bdefd19ee99534d88c977df9",
+  "obfuscation": {
+    "tool": "nes-hack-lua-obfuscate",
+    "version": "1.0.0",
+    "profile": "local-rename-v1",
+    "seed": "deterministic"
+  },
+  "sharedVersion": "06800195c8e3"
+}

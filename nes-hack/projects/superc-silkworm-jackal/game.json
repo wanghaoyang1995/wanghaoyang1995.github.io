@@ -1,0 +1,219 @@
+{
+  "id": "superc-silkworm-jackal",
+  "version": "0.1.1",
+  "title": "魂斗罗2 · 中东战争赤色要塞融合版",
+  "subtitle": "三作载具与原声融合 · 单人变身 / 本地双人",
+  "description": "新增可向下开火的坦克，改善第7关窄道通行与第8关上下拖屏。",
+  "note": "单人默认吉普；Select+B依次切换吉普→直升机→坦克→吉普，长按只切一次，松开再按继续切。双人初始1P直升机、2P吉普，双人可各自换车，换车保留各自武器等级。横版吉普B射击、A短按小跳36像素、长按大跳59像素，上下调炮塔，按住A落地会连跳；Down+A可穿过单向平台向下跳，实心地面不穿过；飞机A+B改变射击方向。坦克四向移动，B沿朝向射击，可向下射击打通第7关窄道，A不跳跃。第2、6关吉普和飞机采用赤色要塞玩法，B向上射击、A投弹；吉普八向投弹，飞机向前，满级飞机机枪为60度三束。升级最高3级，换关保留、死亡回0级。第8关支持正常上下拖屏；最终Boss须瞄准头部/眼睛，背景身体不受伤。飞机可升至头部高度射击，吉普可在头部下方向上开火。第一关运输机进场时，吉普会摔爆扣一命后重生，飞机悬停后再变吉普可正常落地，坦克进场后可安全落地。横版与俯视关音效分别来自中东战争和赤色要塞。2P小键盘需开启Num Lock，触屏为单人。附加等级、选车及冷却暂不支持即时存读档。",
+  "controls": [
+    {
+      "player": "1P",
+      "label": "移动 / 飞行 / 调整炮塔",
+      "keys": [
+        "W",
+        "A",
+        "S",
+        "D"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "射击",
+      "keys": [
+        "J"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "吉普跳跃（下+A穿过单向平台） / 飞机配合射击转向 / 俯视投弹；坦克不跳跃",
+      "keys": [
+        "K"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "切换吉普 / 直升机 / 坦克",
+      "keys": [
+        "ShiftLeft",
+        "J"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "选择单人 / 双人",
+      "keys": [
+        "ShiftLeft"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "开始 / 游戏内暂停",
+      "keys": [
+        "Enter"
+      ]
+    },
+    {
+      "player": "2P",
+      "label": "移动 / 飞行 / 调整炮塔",
+      "keys": [
+        "ArrowUp",
+        "ArrowLeft",
+        "ArrowDown",
+        "ArrowRight"
+      ]
+    },
+    {
+      "player": "2P",
+      "label": "射击",
+      "keys": [
+        "Numpad2"
+      ]
+    },
+    {
+      "player": "2P",
+      "label": "吉普跳跃（下+A穿过单向平台） / 飞机配合射击转向 / 俯视投弹；坦克不跳跃",
+      "keys": [
+        "Numpad3"
+      ]
+    },
+    {
+      "player": "2P",
+      "label": "选择",
+      "keys": [
+        "Numpad8"
+      ]
+    },
+    {
+      "player": "2P",
+      "label": "开始",
+      "keys": [
+        "Numpad9"
+      ]
+    },
+    {
+      "player": "2P",
+      "label": "切换吉普 / 直升机 / 坦克",
+      "keys": [
+        "Numpad8",
+        "Numpad2"
+      ]
+    }
+  ],
+  "controllerBindings": [
+    {
+      "port": 0,
+      "Up": [
+        "KeyW"
+      ],
+      "Down": [
+        "KeyS"
+      ],
+      "Left": [
+        "KeyA"
+      ],
+      "Right": [
+        "KeyD"
+      ],
+      "B": [
+        "KeyJ"
+      ],
+      "A": [
+        "KeyK"
+      ],
+      "Start": [
+        "Enter"
+      ],
+      "Select": [
+        "ShiftLeft"
+      ]
+    },
+    {
+      "port": 1,
+      "Up": [
+        "ArrowUp"
+      ],
+      "Down": [
+        "ArrowDown"
+      ],
+      "Left": [
+        "ArrowLeft"
+      ],
+      "Right": [
+        "ArrowRight"
+      ],
+      "B": [
+        "Numpad2"
+      ],
+      "A": [
+        "Numpad3"
+      ],
+      "Start": [
+        "Numpad9"
+      ],
+      "Select": [
+        "Numpad8"
+      ]
+    }
+  ],
+  "touchControls": [
+    {
+      "player": "1P",
+      "label": "移动 / 飞行 / 调整炮塔",
+      "keys": [
+        "W",
+        "A",
+        "S",
+        "D"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "射击",
+      "keys": [
+        "J"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "吉普跳跃（下+A穿过单向平台） / 飞机配合射击转向 / 俯视投弹；坦克不跳跃",
+      "keys": [
+        "K"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "切换吉普 / 直升机 / 坦克",
+      "keys": [
+        "ShiftLeft",
+        "J"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "选择单人 / 双人",
+      "keys": [
+        "ShiftLeft"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "开始 / 游戏内暂停",
+      "keys": [
+        "Enter"
+      ]
+    }
+  ],
+  "schemaVersion": 1,
+  "rom": "game.nes",
+  "romSha256": "3f47051315209efcd3465f26f07496a5d65a9db88ebe504b5982a81314cd8036",
+  "lua": "game.4b0ea19b4c83.lua",
+  "sourceSha256": "469946170599b71e0a2fcbced08877b35bb91aadad12420ff208e532052b4fd2",
+  "outputSha256": "4b0ea19b4c83420490b9ec1bd5d087e34d5477c7bf87b15c0b4acf8eea8c70d3",
+  "obfuscation": {
+    "tool": "nes-hack-lua-obfuscate",
+    "version": "1.0.0",
+    "profile": "local-rename-v1",
+    "seed": "deterministic"
+  },
+  "sharedVersion": "06800195c8e3"
+}

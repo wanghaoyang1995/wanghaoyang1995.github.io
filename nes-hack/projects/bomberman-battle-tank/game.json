@@ -1,0 +1,89 @@
+{
+  "id": "bomberman-battle-tank",
+  "version": "0.1.3",
+  "title": "炸弹超人·坦克大战",
+  "family": "炸弹超人",
+  "subtitle": "坦克射击与炸弹迷宫 · 保护老鹰基地",
+  "description": "坦克驶入原炸弹超人迷宫，保留原怪物寻路与全部道具，加入升星子弹、敌方坦克和老鹰基地。",
+  "note": "单人游戏。方向键或WASD移动，J发射子弹，K放置炸弹；取得遥控器后，J同时射击与遥控引爆。初级与一星子弹仅打敌人，二星可拆砖，三星可拆内部石墙；外围边界不可破坏。每关仍保留一件原炸弹超人道具，取得与效果保持原作。每关初始敌群随机有3～5辆红闪道具车（平均4辆）；用子弹、原炸弹或全屏炸弹击毁，都会随机掉落星星、全屏炸弹、定身时钟或钢盔，道具落在被击毁的那一格。出口增援与超时刷怪不追加道具车。星星最多升至三星；时钟与钢盔持续约10.7秒。敌人保留原移动和寻路，仅在车头朝向且与玩家同线时开火，每只同时一发。出生点老鹰基地可穿过；敌人碰触或任何子弹（包括自己的）击中基地会直接游戏结束，钢盔无法保护基地。炸开砖墙寻找出口并清除敌人通关；子弹击中门也会刷怪。保留原倒计时，超时出现原版特殊怪，不发弹但可被玩家子弹击杀；略过计时奖励关。保留坦克大战原枪声与炸弹超人原放弹、爆炸声；修复枪声结束后旧背景音符重触发的问题。Enter开始或暂停。",
+  "controls": [
+    {
+      "player": "1P",
+      "label": "移动",
+      "keys": [
+        "W",
+        "A",
+        "S",
+        "D",
+        "ArrowUp",
+        "ArrowLeft",
+        "ArrowDown",
+        "ArrowRight"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "射击／遥控引爆",
+      "keys": [
+        "J"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "放置炸弹",
+      "keys": [
+        "K"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "开始／暂停",
+      "keys": [
+        "Enter"
+      ]
+    }
+  ],
+  "controllerBindings": [
+    {
+      "port": 0,
+      "Up": [
+        "KeyW",
+        "ArrowUp"
+      ],
+      "Down": [
+        "KeyS",
+        "ArrowDown"
+      ],
+      "Left": [
+        "KeyA",
+        "ArrowLeft"
+      ],
+      "Right": [
+        "KeyD",
+        "ArrowRight"
+      ],
+      "B": [
+        "KeyJ"
+      ],
+      "A": [
+        "KeyK"
+      ],
+      "Start": [
+        "Enter"
+      ]
+    }
+  ],
+  "schemaVersion": 1,
+  "rom": "game.nes",
+  "romSha256": "4e57f08754a2ff7ec788245629fb70f99d4e003f66f86742566bca99c810a244",
+  "lua": "game.c160bc52f0b2.lua",
+  "sourceSha256": "97e295dda4a4c33fc5869c70e3dac88f860da70c6dea621886d3375e325a20a2",
+  "outputSha256": "c160bc52f0b20c71f7aa7d04d34500b4b37548d0189e2e989ebdcf13854e98c1",
+  "obfuscation": {
+    "tool": "nes-hack-lua-obfuscate",
+    "version": "1.0.0",
+    "profile": "local-rename-v1",
+    "seed": "deterministic"
+  },
+  "sharedVersion": "06800195c8e3"
+}
