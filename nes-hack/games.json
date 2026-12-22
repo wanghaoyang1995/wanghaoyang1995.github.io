@@ -1,0 +1,631 @@
+{
+  "brand": "红白机脑洞游戏厅",
+  "slug": "fc-remix",
+  "games": [
+    {
+      "id": "shadow-contra-coop",
+      "title": "赤影战士 · 魂斗罗版",
+      "version": "1.0.4",
+      "subtitle": "双人合作 · 每人 16 命",
+      "note": "双人游玩时按 Enter 跳过开场，左 Shift 选 2 PLAYER，按 Enter 进入 PLAYER SELECT，再按 Enter 确认。2P 请开启 Num Lock。\n按住下再跳可穿过薄平台。小补给加 4 命，大补给补满 16 命。阵亡只会失去自己的武器和 R 强化。",
+      "players": "双人",
+      "tags": [
+        "双人"
+      ],
+      "recommended": true,
+      "family": "赤影战士",
+      "description": "两人并肩闯关，各自拾取武器、补充命数，开火不会误伤队友。",
+      "en": {
+        "title": "Shadow of the Ninja · Contra Co-op",
+        "subtitle": "Local co-op · 16 lives each",
+        "family": "Shadow of the Ninja",
+        "description": "Fight side by side with separate weapons and lives. Friendly fire is off."
+      }
+    },
+    {
+      "id": "mitsume-contra-lives",
+      "title": "三目童子 · 魂斗罗命数版",
+      "version": "0.1.1",
+      "subtitle": "六命挑战 · 空降复活",
+      "note": "血条每格代表一条命，最多 6 命。复活落地后无敌约 2 秒。无处降落时回到检查点。补血道具、1UP 和小鸟各补 1 命。\n商店里用 A / D 选商品，按 K 查看，再按 K 购买，J 取消。暂停后用 A / D 或左 Shift 换枪。按住左 Shift + J 蓄力，松开投出红鹰。",
+      "players": "单人",
+      "tags": [
+        "单人"
+      ],
+      "recommended": false,
+      "family": "三目童子",
+      "description": "挨一击就掉一条命。空降复活后，趁短暂无敌带着买好的枪继续闯关。",
+      "en": {
+        "title": "Mitsume ga Tooru · Contra Lives Mode",
+        "subtitle": "Six lives · Airborne respawns",
+        "family": "Mitsume ga Tooru",
+        "description": "One hit costs a life. Drop back in with your guns and use the brief invincibility to push ahead."
+      }
+    },
+    {
+      "id": "mitsume-contra",
+      "title": "三目童子 · 魂斗罗血量版",
+      "version": "0.4.0",
+      "subtitle": "六格生命 · 金币买枪",
+      "note": "用 A / D 选 EASY 或 NORMAL，按 Enter 开始。S 卧倒，按住 S 再按 A 或 D 可斜向下瞄准。\n商店里用 A / D 选商品，按 K 查看，再按 K 购买，J 取消。暂停后用 A / D 或左 Shift 换枪。\n按住左 Shift + J 约 2 秒，松开投出红鹰。跳上飞回的红鹰，按住 K 高跳。",
+      "players": "单人",
+      "tags": [
+        "单人"
+      ],
+      "recommended": false,
+      "family": "三目童子",
+      "description": "用金币买机枪、散弹枪和激光枪，跳上飞回的红鹰，借力跃上高台。",
+      "en": {
+        "title": "Mitsume ga Tooru · Contra Health Mode",
+        "subtitle": "Six health segments · Weapon shops",
+        "family": "Mitsume ga Tooru",
+        "description": "Spend coins on a machine gun, shotgun or laser. Ride the returning Red Hawk to reach high ledges."
+      }
+    },
+    {
+      "id": "contra-coin-rain",
+      "title": "打金币",
+      "version": "0.5.0",
+      "subtitle": "射击升值 · 空中接币",
+      "note": "用上下键或左 Shift 选模式。计时模式共 10 关，每关要攒够目标金额并活到倒计时结束。自定义模式不限时，上下选择项目，左右调整，弹速设为 0 可关闭该方向的来弹。\n拾取 N、M、S 换枪。金币每中 4 次升值一档，同一发散弹只算一次。面值 1000 的金币闪烁后再中 3 次就会消失。\n按住下方向键卧倒避弹，中弹即失败。暂停时按 J 回标题。",
+      "description": "朝掉落的金币开火，让它们升值。躲开来弹，在金币落地前接住它们。",
+      "players": "单人",
+      "tags": [
+        "单人"
+      ],
+      "recommended": false,
+      "family": "三目童子",
+      "en": {
+        "title": "Coin Rain",
+        "subtitle": "Shoot coins · Catch them in midair",
+        "family": "Mitsume ga Tooru",
+        "description": "Shoot falling coins to raise their value, dodge incoming fire and catch each coin before it hits the ground."
+      }
+    },
+    {
+      "id": "xiangqi-fighter",
+      "title": "中国象棋·格斗版",
+      "version": "0.1.0",
+      "subtitle": "象棋对弈 · 三局两胜枪战",
+      "description": "轮到你走棋时，可以让出一回合发起枪战。借棋子掩护，先赢两局就赢下整盘棋。",
+      "note": "1P 按 K 确认。选 VS 双人对弈，选难度与电脑对弈。2P 请开启 Num Lock。\n轮到自己时按 Select + B 发起决斗。对手用相同组合键应战，直接走棋则拒绝。电脑有一半概率应战。\n决斗时可在全屏移动，向八个方向射击。棋子能挡人挡弹，中一枪就输掉这一小局。",
+      "players": "双人",
+      "tags": [
+        "双人"
+      ],
+      "recommended": false,
+      "family": "中国象棋",
+      "en": {
+        "title": "Xiangqi Showdown",
+        "subtitle": "Chinese chess · Best-of-three duels",
+        "family": "Xiangqi",
+        "description": "Give up a turn to challenge your opponent to a shootout. Take cover behind the pieces and win two rounds to claim the match."
+      }
+    },
+    {
+      "id": "dd2-shadow-skills",
+      "title": "双截龙2 · 气功隐身版",
+      "version": "0.1.9",
+      "subtitle": "残影诱敌 · 强化气功波",
+      "description": "隐身突进，留下残影引开敌人。个人得分达到 2 万后，可消耗半格血打出强化气功波。",
+      "note": "站稳后才能发动技能。快速双击左或右，向该方向瞬移一小段。隐身约 2 秒，期间免伤，步速为平时的 1.5 倍，击中敌人立即现身。\n按住 Select，按出拳键向前发波，按踢腿键转身发波。普通波伤害 18，命中得 200 分。个人满 2 万分后自动强化，范围扩大，出招时间减半，伤害 72。每发消耗 8 点血，剩余 8 点或更少时无法发射。\n2P 请开启 Num Lock。",
+      "players": "双人",
+      "tags": [
+        "双人"
+      ],
+      "recommended": false,
+      "family": "双截龙2",
+      "en": {
+        "title": "Double Dragon II · Shadow Skills",
+        "subtitle": "Decoys · Powered-up energy blasts",
+        "family": "Double Dragon II",
+        "description": "Vanish and leave a decoy behind. At 20,000 points, trade half a health segment for a stronger blast."
+      }
+    },
+    {
+      "id": "battlecity-enhanced",
+      "title": "坦克大战原版增强版",
+      "version": "0.1.2",
+      "subtitle": "自选战场参数 · 五束散射",
+      "description": "自己调节坦克速度和敌军增援节奏，守住基地，收集四颗星解锁五束散射。",
+      "note": "开场用上下键选择项目，左右键调整。可设置敌我移速、弹速、敌军数量、增援间隔和出生点数量。按射击键或 Enter 确认，松开后用左 Shift 选人数，按 Enter 开始。2P 请开启 Num Lock。\n每颗星升一级，4 级可发射五束散弹。阵亡回到 0 级。锁定等级后，两人拾星或阵亡都保持选定等级。",
+      "players": "双人",
+      "tags": [
+        "双人"
+      ],
+      "recommended": false,
+      "family": "坦克大战",
+      "en": {
+        "title": "Battle City · Enhanced",
+        "subtitle": "Custom battles · Five-way spread",
+        "family": "Battle City",
+        "description": "Set tank speeds and the pace of reinforcements, defend your base and collect four stars to fire a five-way spread."
+      }
+    },
+    {
+      "id": "battlecity-superc",
+      "title": "坦克大战疯狂版",
+      "version": "0.1.7",
+      "subtitle": "八向射击 · 每关 40 辆敌车",
+      "description": "操纵魂斗罗战士守卫基地，迎击从六处涌来的坦克。敌车最多六辆同时在场，随打随补。",
+      "note": "用左 Shift 选人数，按 Enter 开始。2P 请开启 Num Lock。E 显示本关剩余敌人数。自己的子弹也能摧毁基地，开火时避开它。\n击毁红色闪光坦克或空中道具箱，靠近拾取道具。星星让武器按 N → M → S → L 升级，L 能打穿钢墙，阵亡回到 N。B 提供护盾，R 加命，红鹰炸弹清场。",
+      "players": "双人",
+      "tags": [
+        "双人"
+      ],
+      "recommended": false,
+      "family": "坦克大战",
+      "en": {
+        "title": "Battle City · Super C Frenzy",
+        "subtitle": "Eight-way fire · 40 tanks per stage",
+        "family": "Battle City",
+        "description": "Defend the base as a Super C commando. Tanks pour in from six spawn points, replacing fallen enemies to keep up to six in play."
+      }
+    },
+    {
+      "id": "shadow-battle-tank-iron",
+      "title": "坦克赤影战士-子弹穿铁版",
+      "version": "0.1.3",
+      "subtitle": "三星穿铁 · 破墙开路",
+      "note": "双人游玩时按 Enter 跳过开场，左 Shift 选 2 PLAYER，按 Enter 进入 PLAYER SELECT，再按 Enter 确认。2P 请开启 Num Lock。\n受击后坦克爆炸，失去武器升级。血条最多 16 格，一击可能扣掉多格。还有血量就能重生。小补给恢复 4 格，大补给和击败首领都能补满血量。",
+      "players": "双人",
+      "tags": [
+        "双人",
+        "坦克"
+      ],
+      "recommended": false,
+      "family": "赤影战士",
+      "description": "驾驶坦克收集三颗星，轰开坚硬的墙壁，给自己和队友打出一条新路。",
+      "en": {
+        "title": "Shadow of the Ninja · Steel Breaker",
+        "subtitle": "Three stars · Steel-breaking shells",
+        "family": "Shadow of the Ninja",
+        "description": "Collect three stars to blast through solid walls and open new routes for your tank and your partner."
+      }
+    },
+    {
+      "id": "tmnt-enhanced",
+      "title": "忍者神龟格斗 · 龙珠增强版",
+      "version": "1.0.0",
+      "subtitle": "双倍耐久 · 龙珠五连发",
+      "note": "选 VS PLAYER 对战时，双方都要在设置页按开始键。1P 按 Enter，2P 开启 Num Lock 后按小键盘 9。\n屏幕上方显示余珠数和持珠箭头。持珠时输入「下 → 斜前下 → 前 + B」，最多连发五颗。前方以角色朝向为准。",
+      "players": "双人",
+      "tags": [
+        "双人"
+      ],
+      "recommended": false,
+      "family": "忍者神龟格斗",
+      "description": "每回合双方各有五颗龙珠，抓准对手露出破绽的瞬间一口气连发。",
+      "en": {
+        "title": "TMNT Tournament Fighters · Dragon Orbs",
+        "subtitle": "Double health · Five-orb bursts",
+        "family": "TMNT Tournament Fighters",
+        "description": "Each fighter starts every round with five orbs. Wait for an opening and fire them in one burst."
+      }
+    },
+    {
+      "id": "shadow-silkworm",
+      "title": "赤影战士 · 中东战争版",
+      "version": "0.1.6",
+      "subtitle": "直升机与吉普 · 单人换车 / 双人合作",
+      "description": "蓝忍者开直升机，红忍者开吉普，可单人切换载具，也可双人分头掩护。",
+      "note": "在 PLAYER SELECT 按左 Shift 交换红蓝角色，Enter 确认。2P 使用小键盘时请开启 Num Lock。\n直升机按住动作键压低炮口。吉普用上、下转炮塔，短按动作键小跳，长按高跳，按「下 + 动作」穿过薄平台。\n吉普在梯口按上、下爬梯，松开停住，按动作键跳离。每人 16 条命，每次受伤损失一命。P 升级火力，1 加命，S 提供保护，B 清屏。",
+      "players": "双人",
+      "tags": [
+        "双人"
+      ],
+      "recommended": false,
+      "family": "赤影战士",
+      "en": {
+        "title": "Shadow of the Ninja · Silkworm",
+        "subtitle": "Helicopter and jeep · Solo or co-op",
+        "family": "Shadow of the Ninja",
+        "description": "Blue flies the helicopter and Red drives the jeep. Switch vehicles solo or cover each other in co-op."
+      }
+    },
+    {
+      "id": "shadow-battle-tank",
+      "title": "赤影战士 · 坦克版",
+      "version": "0.1.1",
+      "subtitle": "四向坦克 · 三星火力 · 双人合作",
+      "note": "标题画面用左 Shift 选择人数，按 Enter 开始，在 PLAYER SELECT 再按 Enter 确认。2P 使用小键盘时请开启 Num Lock。\n每人 16 条命。头盔提供保护，炸弹清敌，坦克道具加一命。坦克可以驶出画面再返回，遇到实墙要绕行。",
+      "players": "双人",
+      "tags": [
+        "双人",
+        "坦克"
+      ],
+      "recommended": false,
+      "family": "赤影战士",
+      "description": "驾驶坦克攻入忍者关卡，拾星加快弹速和射速，升到三星打出双倍伤害。",
+      "en": {
+        "title": "Shadow of the Ninja · Tank Edition",
+        "subtitle": "Four-way movement · Three stars · Co-op",
+        "family": "Shadow of the Ninja",
+        "description": "Drive a tank through ninja territory. Stars boost shell speed and firing rate, then double damage at three stars."
+      }
+    },
+    {
+      "id": "shadow-lightning",
+      "title": "赤影战士 · 高频闪电版",
+      "version": "1.0.1",
+      "subtitle": "持续闪电 · 满级武器切换",
+      "note": "选择 1 PLAYER 开始。闪电初始关闭，按左 Shift + J 开启，再按一次关闭。闪电不耗血，左 Shift + K 的必杀技会消耗生命值。\n左右移动时自动加速。抓住平台底部时，按上可翻上平台，按跳跃键可松手。",
+      "players": "单人",
+      "tags": [
+        "单人"
+      ],
+      "recommended": false,
+      "family": "赤影战士",
+      "description": "边跑跳边用闪电攻击周围敌人，随时切换满级的刀、锚、炸弹和飞镖。",
+      "en": {
+        "title": "Shadow of the Ninja · Lightning Storm",
+        "subtitle": "Continuous lightning · Max-level weapons",
+        "family": "Shadow of the Ninja",
+        "description": "Run and jump while lightning strikes nearby enemies. Switch between sword, anchor, bombs and throwing stars."
+      }
+    },
+    {
+      "id": "jackal-superc",
+      "title": "赤色要塞·魂斗罗版",
+      "version": "0.1.1",
+      "subtitle": "步兵突袭 · 四种枪械 · 营救战俘",
+      "description": "操控魂斗罗士兵突入敌营，用手雷或火箭炸开建筑，营救战俘升级火力。",
+      "note": "按住射击键朝移动方向连续开火。按选择键依次切换 N 普通弹、M 机枪、S 五向散弹和 L 激光。\n双人游戏时，2P 请开启 Num Lock。用完命数后，同时按射击和重武器键，可向还有余命的同伴借一命。",
+      "players": "双人",
+      "tags": [
+        "双人"
+      ],
+      "recommended": false,
+      "family": "赤色要塞",
+      "en": {
+        "title": "Jackal · Contra Edition",
+        "subtitle": "Infantry raids · Four guns · Rescue missions",
+        "family": "Jackal",
+        "description": "Lead Contra commandos into enemy camps. Blast buildings open with grenades or rockets and rescue prisoners to upgrade your gun."
+      }
+    },
+    {
+      "id": "mario-multiverse",
+      "title": "超级马里奥多合一",
+      "version": "0.1.1",
+      "subtitle": "六角色切换 · 共享武器等级",
+      "note": "左 Shift + J 依次切换马里奥、魂斗罗、坦克、直升机、吉普和战机。蘑菇和花提升等级，切换时保留等级。火焰马里奥再升级可发射双火球。\n马里奥从下方顶开问号砖，其余角色开枪触发。三星坦克能击碎硬墙，受击一次退回初级。魂斗罗、直升机、吉普和战机受击即死。\n魂斗罗用 N、S 弹时点按 J 或按住 U，M、L 弹可按住 J。单按「下」伏地，边走边按「下 + 攻击」可斜向下开火。\n直升机按 J 同时向前和斜下射击，按 J + K 改为斜下和正下射击。吉普按 W 将炮塔转向后方，按 S 转回前方。",
+      "players": "单人",
+      "tags": [
+        "单人"
+      ],
+      "recommended": false,
+      "family": "超级马里奥多合一",
+      "description": "用马里奥顶开问号砖，换坦克轰碎硬墙，或驾驶直升机飞越深坑。",
+      "en": {
+        "title": "Super Mario Multiverse",
+        "subtitle": "Six characters · Shared weapon level",
+        "family": "Super Mario Bros.",
+        "description": "Bump question blocks as Mario, blast through walls in a tank or fly a helicopter across wide gaps."
+      }
+    },
+    {
+      "id": "contra-battle-tank",
+      "title": "魂斗罗 · 坦克版",
+      "version": "0.1.4",
+      "subtitle": "四向坦克 · 七星升级 · 三束散弹",
+      "description": "驾驶坦克穿过丛林和基地，拾星提升移速与火力，用三束散弹压制敌军。",
+      "note": "坦克可上下左右移动，向下穿过薄平台。进入基地后，击破目标解除电网。触屏请选择 1 PLAYER，双人游戏时 2P 请开启 Num Lock。\n三星起伤害翻倍，四星双发、五星三发平行弹，六星起发射三束散弹。三星至六星移速提高 12.5%，七星提高 25%。\n两人独立升级，过关保留星级，阵亡降两星。B 提供短暂无敌，R 加一命，炸弹清屏。",
+      "players": "双人",
+      "tags": [
+        "双人",
+        "坦克"
+      ],
+      "recommended": false,
+      "family": "魂斗罗",
+      "en": {
+        "title": "Contra · Tank Edition",
+        "subtitle": "Four-way movement · Seven stars · Three-way spread",
+        "family": "Contra",
+        "description": "Drive through jungles and bases, collecting stars to boost speed and firepower. Sweep enemy lines with a three-way spread."
+      }
+    },
+    {
+      "id": "superc-silkworm-jackal",
+      "title": "魂斗罗2 · 中东战争赤色要塞融合版",
+      "version": "0.1.1",
+      "subtitle": "吉普、直升机与坦克 · 双人独立换车",
+      "description": "横版关卡驾驶吉普跳跃、直升机俯射或坦克开路，俯视关卡可瞄准投弹。",
+      "note": "第一关空降时，吉普着地会损失一命。按选择键 + 射击换成直升机或坦克安全入场。双人可各自换车，2P 请开启 Num Lock。触屏请选择单人。\n横版关卡中，吉普按上、下转炮塔，短按动作键小跳，长按高跳并连续起跳，按「下 + 动作」穿过薄平台。直升机同时按动作和射击改变射向。坦克随朝向开火，第七关可向下射击打通窄道。\n第二、六关驾驶吉普或直升机时，按射击键向上开火，按动作键投弹。吉普可朝八个方向投弹，直升机向前投弹。\n武器最高三级，换车和过关保留，阵亡归零。最终首领要瞄准头部或眼睛。",
+      "players": "双人",
+      "tags": [
+        "双人"
+      ],
+      "recommended": false,
+      "family": "魂斗罗2",
+      "en": {
+        "title": "Super C · Silkworm × Jackal",
+        "subtitle": "Switch vehicles · Solo or co-op",
+        "family": "Super C",
+        "description": "Jump in the jeep, fire downward from the helicopter or clear a path with the tank. Drop bombs in overhead stages."
+      }
+    },
+    {
+      "id": "superc-battle-tank",
+      "title": "魂斗罗2 · 坦克版",
+      "version": "0.1.9",
+      "subtitle": "四向坦克 · 七星升级 · 三束散弹",
+      "description": "在横版和俯视关卡中驾驶坦克作战，拾星把单发炮弹升级为三束散弹。",
+      "note": "坦克可上下左右移动，向下穿过薄平台。第五关对准下行通道按住下，让镜头跟着坦克下降。触屏请选择 1 PLAYER，双人游戏时 2P 请开启 Num Lock。\n三星起伤害翻倍，四星双发、五星三发平行弹，六星起发射三束散弹。三星至六星移速提高 12.5%，七星提高 25%。\n两人独立升级，过关保留星级，阵亡降两星。B 提供短暂无敌，R 加一命，炸弹清屏。",
+      "players": "双人",
+      "tags": [
+        "双人",
+        "坦克"
+      ],
+      "recommended": false,
+      "family": "魂斗罗2",
+      "en": {
+        "title": "Super C · Tank Edition",
+        "subtitle": "Four-way movement · Seven stars · Three-way spread",
+        "family": "Super C",
+        "description": "Fight through side-scrolling and overhead stages in a tank. Collect stars to turn single shots into a three-way spread."
+      }
+    },
+    {
+      "id": "dd2-final-fight",
+      "title": "双截龙2 · 快打旋风版",
+      "version": "0.10.0",
+      "family": "双截龙2",
+      "subtitle": "三人轮换 · 万分解锁绝招",
+      "description": "在 Cody、Guy 和 Haggar 之间切换，用抓投和旋风攻击突围，攒够一万分解锁三人的绝招。",
+      "note": "选择单人游戏。站稳后松开方向键，按左 Shift + J 切换角色。\n贴近敌人继续前进即可抓住。原地按 J 抓击，方向键 + J 背摔，按 K 带人起跳。旋风攻击首次命中消耗半格血。\n达到 10,000 分后，在地面按左 Shift + K 发动绝招。Cody 发气功波，Guy 两段横扫，Haggar 向前飞扑。",
+      "players": "单人",
+      "tags": [
+        "单人"
+      ],
+      "recommended": false,
+      "en": {
+        "title": "Double Dragon II · Final Fight",
+        "subtitle": "Three fighters · Specials at 10,000 points",
+        "family": "Double Dragon II",
+        "description": "Switch between Cody, Guy and Haggar. Fight through crowds with throws and spin attacks to unlock all three special moves."
+      }
+    },
+    {
+      "id": "douluo-gold-boost",
+      "title": "斗罗童子-打金强化版",
+      "version": "0.1.3",
+      "family": "三目童子",
+      "subtitle": "三种形态 · 射击金币升值",
+      "description": "切换魂斗罗战士、三目童子和沙罗曼蛇战机，射击金币提高面值，再用金币买武器和额外生命。",
+      "note": "左 Shift + J 切换形态。战士的 N、S 枪要点射，M、L 枪可按住射击。三目童子长按 J 后松开投叉。战机可自由飞行，朝右开火。\n三种形态共享武器升级。暂停后用方向键选择已购弹药。商店里的 1UP、小鸟和回血道具各加一命。\n金币每打中 4 次升一档，最高 5,000。满级后再打 5 次就会消失，闪烁时尽快拾取。总额超过 99,990 时，每 5,000 金币自动换一命。",
+      "players": "单人",
+      "tags": [
+        "单人"
+      ],
+      "recommended": false,
+      "en": {
+        "title": "Mitsume ga Tooru · Contra Gold Rush",
+        "subtitle": "Three forms · Shoot coins to raise their value",
+        "family": "Mitsume ga Tooru",
+        "description": "Switch between a Contra soldier, the three-eyed hero and a Salamander fighter. Shoot coins to earn more gold for weapons and extra lives."
+      }
+    },
+    {
+      "id": "bomberman-battle-tank",
+      "title": "炸弹超人·坦克大战",
+      "version": "0.1.3",
+      "family": "炸弹超人",
+      "subtitle": "炸墙找门 · 守卫老鹰基地",
+      "description": "驾驶坦克炸开迷宫，击毁闪红的敌车收集道具。清光敌人后穿过出口，别让炮弹击中基地。",
+      "note": "你可以穿过老鹰基地。敌人碰到基地，或任何一方的子弹击中它，都会立即结束游戏。敌车正面对准你时就会开火。\n闪红的敌车会掉落星星、清屏炸弹、定身时钟或护身钢盔。二星可打碎砖墙，三星还能拆内部石墙。阵亡后星级归零。\n拿到遥控器后，按 J 同时开火和引爆炸弹。射中或炸到出口会引来增援。超时出现的怪物也能用子弹消灭。",
+      "players": "单人",
+      "tags": [
+        "单人",
+        "坦克"
+      ],
+      "recommended": false,
+      "en": {
+        "title": "Bomberman · Battle City",
+        "subtitle": "Blast through walls · Guard the eagle",
+        "family": "Bomberman",
+        "description": "Drive a tank through the maze, bomb walls to uncover the exit and clear out every enemy before heading through the door."
+      }
+    },
+    {
+      "id": "superc-inverted",
+      "title": "魂倒罗2",
+      "version": "0.1.1",
+      "family": "魂斗罗2",
+      "subtitle": "反向射击 · 单人或双人",
+      "description": "向右跑，朝左打。落地、腾空和俯视关各有一套瞄准规则，双人也要一起倒着打。",
+      "note": "标题画面按左 Shift 选择人数。2P 使用数字小键盘，需开启 Num Lock。触屏请选择 1 PLAYER。\n横版关左右移动时朝背后射击。地面按上卧倒，开火却朝上。按下抬枪，开火则从脚边平射。地面斜射只反转左右，下 + 跳跃可穿过薄平台。\n空中射击上下、左右都反转，按右上会打向左下。俯视关移动和射击方向始终相反。",
+      "players": "双人",
+      "tags": [
+        "双人"
+      ],
+      "recommended": false,
+      "en": {
+        "title": "Super C · Reverse Fire",
+        "subtitle": "Reversed aim · Solo or local co-op",
+        "family": "Super C",
+        "description": "Run right and fire left. Learn how your aim changes on the ground, in midair and in overhead stages, solo or with a partner."
+      }
+    },
+    {
+      "id": "contra-turret",
+      "title": "魂斗罗1-炮台版",
+      "version": "0.1.5",
+      "family": "魂斗罗",
+      "subtitle": "飞行炮台 · 八向瞄准",
+      "description": "操纵飞行炮台，边躲避地形边调整炮口。收集三枚 R，蓄力发射能分裂成八颗火球的炮弹。",
+      "note": "标题画面按左 Shift 选择人数。2P 使用数字小键盘，需开启 Num Lock。触屏请选择 1 PLAYER。\n按方向 + 调炮口可八向瞄准，单按调炮口逆时针转 45°。移动时炮口方向不变。可穿过薄平台，小心被硬墙挤出画面。\n前两枚 R 提高射速。第三枚 R 解锁火球，点射命中分裂成 4 颗，按住约半秒后松开可分裂成 8 颗。S 加速，B 暂时无敌。阵亡失去 R 和 S。",
+      "players": "双人",
+      "tags": [
+        "双人"
+      ],
+      "recommended": false,
+      "en": {
+        "title": "Contra · Flying Turret",
+        "subtitle": "Free flight · Eight-way aim",
+        "family": "Contra",
+        "description": "Steer a flying turret and aim independently as the screen scrolls. Collect three R pickups to charge a shot that splits into eight fireballs."
+      }
+    },
+    {
+      "id": "castlevania-contra",
+      "title": "恶魔城1-魂斗罗版",
+      "version": "0.1.2",
+      "family": "恶魔城",
+      "subtitle": "八向射击 · 红心补弹",
+      "description": "用魂斗罗的八向火力闯入恶魔城，每格血就是一条命。收集红心，给机枪、散弹枪或激光枪补弹。",
+      "note": "左 Shift 切换无限弹药的 N 枪和最后拾取的 M、S 或 L 枪。拾枪时弹药不足 30 发会补至 30 发。弹药耗尽自动切回 N。\n小红心补 10 发，大红心补 20 发，最多 99 发。每组散弹或每束激光只耗 1 发。\nR 提高当前枪的弹速。两把枪可分别强化，拾取任何 M、S 或 L 都会清除两把枪的强化。B 暂时无敌。阵亡保留枪械、弹药和强化。",
+      "players": "单人",
+      "tags": [
+        "单人"
+      ],
+      "recommended": false,
+      "en": {
+        "title": "Castlevania · Contra",
+        "subtitle": "Eight-way fire · Hearts for ammo",
+        "family": "Castlevania",
+        "description": "Storm the castle with Contra’s eight-way arsenal. Each health segment is a life, and hearts supply ammo for machine guns, spread shots and lasers."
+      }
+    },
+    {
+      "id": "gng-green-beret",
+      "title": "魔界村-绿色兵团版",
+      "version": "0.1.2",
+      "family": "魔界村",
+      "subtitle": "刺刀近战 · 空中反击",
+      "description": "带着刺刀和手枪闯魔界村，跃过僵尸后转身反刺，再用手雷、燃烧瓶和火箭筒开路。",
+      "note": "装备刺刀时按 J 近刺，按住 W 再按 J 拔枪射击。捡到手枪后直接按 J 开火。每次攻击都要松开再按。\n起跳方向决定落点，空中可以转身攻击。蓝衣表示有护甲，变成红衣后再中一击就会阵亡，捡盔甲可恢复。\n火箭筒能抵消部分敌弹。遇到需要十字盾才能通过的关卡，带上火箭筒即可。",
+      "players": "单人",
+      "tags": [
+        "单人"
+      ],
+      "recommended": false,
+      "en": {
+        "title": "Ghosts ’n Goblins · Green Beret",
+        "subtitle": "Bayonet combat · Midair counters",
+        "family": "Ghosts ’n Goblins",
+        "description": "Leap over zombies and turn to strike with your bayonet. Pick up grenades, Molotov cocktails and a rocket launcher to clear a path."
+      }
+    },
+    {
+      "id": "contra-sight",
+      "title": "魂斗罗1-光枪版",
+      "version": "0.1.7",
+      "family": "魂斗罗",
+      "subtitle": "第一视角 · 点按或十字键瞄准",
+      "description": "瞄准敌人，优先击落逼近的红弹。用散弹拦截成群子弹，或用激光沿直线扫清威胁。",
+      "note": "选择 1 PLAYER。游戏中按 Select（左 Shift）切换模式。\n点按模式（默认）　点画面或按鼠标左键射击、拾取道具。按住 → 或 D 前进，瀑布关同键上行。按 ↑ / ↓ 或 W / S 切枪，右键或 A（K）换弹。\n手柄模式　画面自动推进，十字键或 WASD 移动准星，B（J）射击，轻按 A（K）换弹。按住 A 再按 ↑ / ↓ 切枪。\n红弹越大，离你越近。弹药不足时，开火可触发换弹。开局 3 条命，每条命 6 格血。N、S、L 每枪分别消耗 1、2、3 发。捡到 S 或 L 会立即装备。R 将弹匣从 20 发扩至 30、40 发，F 加快换弹，M 回复 3 格血（上限 6 格），B 暂时无敌。",
+      "players": "单人",
+      "tags": [
+        "单人"
+      ],
+      "recommended": false,
+      "en": {
+        "title": "Contra · Light Gun",
+        "subtitle": "First-person shooting · Pointer or D-pad",
+        "family": "Contra",
+        "description": "Shoot down incoming red bullets before they reach you. Catch clusters with a spread shot or cut a path through them with a laser."
+      }
+    },
+    {
+      "id": "batman-superc",
+      "title": "蝙蝠侠·魂斗罗2版",
+      "version": "0.1.7",
+      "family": "蝙蝠侠",
+      "subtitle": "蹬墙跳 · 共享弹药",
+      "description": "在哥谭的竖井间蹬墙跳跃。机枪无限开火，特种枪械和原作副武器共用弹药。",
+      "note": "回车开始，游戏中按回车切换副武器。轻按再松开左 Shift 可暂停或继续。贴墙后先松开 K，落下时朝墙外再按 K 蹬离。\n按住左 Shift 再按 J 挥拳或使用选中的副武器。弹药上限为 99，补给一次加 30 发，用完自动换回 M。\nM 机枪按住 J 连射。S 为五向散弹，L 为激光，F 按住 J 半秒再松开可打出蓄力火球。R 提高弹速。",
+      "players": "单人",
+      "tags": [
+        "单人"
+      ],
+      "recommended": false,
+      "en": {
+        "title": "Batman · Super Contra",
+        "subtitle": "Wall jumps · Shared ammo",
+        "family": "Batman",
+        "description": "Wall-jump through Gotham. Your machine gun has unlimited ammo. Other guns share a supply with Batman’s weapons."
+      }
+    },
+    {
+      "id": "rockman-superc",
+      "title": "洛克人6合1·魂斗罗2版",
+      "version": "0.1.5",
+      "family": "洛克人",
+      "subtitle": "六代任选 · 特殊能力",
+      "description": "从一至六代中任选一作，用比尔的枪械挑战机器人首领，保留原作特殊武器和辅助能力。",
+      "note": "用 W、S 选择代数，K 确认，回车开始。重开游戏可重新选代。\n平地按住下（S 或 ↓）卧倒，再按 J 或手柄 B 卧射。松开下起身，斜下加射击可边跑边打。梯子口按下可下梯，三至六代按下加跳跃可滑铲。\n游戏中按回车进入菜单，按原作规则选择已获得的能力。回到关卡后按住左 Shift 再按 J 使用。需要持续发动时保持组合键。\nM 机枪按住 J 连射。S 为五向散弹，L 为激光，F 按住 J 半秒再松开可打出蓄力火球。R 提高弹速。B 提供约 8.5 秒防护，衣服在红色与青色间交替。小心落穴。",
+      "players": "单人",
+      "tags": [
+        "单人"
+      ],
+      "recommended": false,
+      "en": {
+        "title": "Mega Man 1–6 · Super Contra",
+        "subtitle": "Six games · Special powers",
+        "family": "Mega Man",
+        "description": "Pick a game from Mega Man 1–6 and challenge the Robot Masters with Bill’s guns. Keep the original weapons and abilities."
+      }
+    },
+    {
+      "id": "ninja-gaiden1-superc",
+      "title": "忍者龙剑传1·魂斗罗2版",
+      "version": "0.1.4",
+      "family": "忍者龙剑传",
+      "subtitle": "蹬墙跳 · 旋身术",
+      "description": "让比尔带着机枪攀上高墙，贴身时挥刀，跃起后发动旋身术。",
+      "note": "按回车开始或暂停。抓墙后按反方向＋K 蹬离。用枪击破道具容器，再接住掉落的物品。\n左 Shift＋J 挥刀。装备忍术并有足够忍力时，按左 Shift＋W＋J 发动。取得旋身术后，在空中按左 Shift＋J。\nM 机枪按住 J 连射。S 为五向散弹，L 为激光，F 按住 J 半秒再松开可打出蓄力火球。R 提高弹速。B 提供约 8.5 秒防护，衣服在红色与青色间交替。小心落穴。",
+      "players": "单人",
+      "tags": [
+        "单人"
+      ],
+      "recommended": false,
+      "en": {
+        "title": "Ninja Gaiden · Super Contra",
+        "subtitle": "Wall jumps · Spin Slash",
+        "family": "Ninja Gaiden",
+        "description": "Scale walls with Bill, fire from a distance and switch to the sword for a midair Spin Slash."
+      }
+    },
+    {
+      "id": "ninja-gaiden2-superc",
+      "title": "忍者龙剑传2·魂斗罗2版",
+      "version": "0.1.5",
+      "family": "忍者龙剑传",
+      "subtitle": "影子分身 · 多向齐射",
+      "description": "召唤两道影子，用同一把枪向不同方向射击。转身时试试让分身掩护后方。",
+      "note": "按回车开始或暂停。抓墙后按反方向＋K 蹬离。按 W、S 沿墙上下移动。用枪击破道具容器，再接住掉落的物品。\n左 Shift＋J 挥刀。装备忍术并有足够忍力时，按左 Shift＋W＋J 发动。分身道具附带 S。最多两道影子一起开火，各自保留左右朝向，跟随本体向上或向下瞄准。\nM 机枪按住 J 连射。S 为五向散弹，L 为激光，F 按住 J 半秒再松开可打出蓄力火球。R 提高弹速。B 提供约 8.5 秒防护，衣服在红色与青色间交替。小心落穴。",
+      "players": "单人",
+      "tags": [
+        "单人"
+      ],
+      "recommended": false,
+      "en": {
+        "title": "Ninja Gaiden II · Super Contra",
+        "subtitle": "Shadow clones · Crossfire",
+        "family": "Ninja Gaiden",
+        "description": "Call up two shadows that fire your current weapon. Turn around and let the shadows cover your back."
+      }
+    },
+    {
+      "id": "ninja-gaiden3-superc",
+      "title": "忍者龙剑传3·魂斗罗2版",
+      "version": "0.1.4",
+      "family": "忍者龙剑传",
+      "subtitle": "攀墙挂杆 · 强化刀",
+      "description": "在高墙和横杆间穿行，打破宝珠取得强化刀，配合五段激光迎击敌人。",
+      "note": "按回车开始或暂停。抓墙后按反方向＋K 蹬离。按 W、S 沿墙上下移动。用枪击破道具容器，再接住掉落的物品。\n左 Shift＋J 挥刀。装备忍术并有足够忍力时，按左 Shift＋W＋J 发动。拾取强化刀还会装备 L 激光。\nM 机枪按住 J 连射。S 为五向散弹，L 为激光，F 按住 J 半秒再松开可打出蓄力火球。R 提高弹速。B 提供约 8.5 秒防护，衣服在红色与青色间交替。小心落穴。",
+      "players": "单人",
+      "tags": [
+        "单人"
+      ],
+      "recommended": false,
+      "en": {
+        "title": "Ninja Gaiden III · Super Contra",
+        "subtitle": "Climb and hang · Sword upgrade",
+        "family": "Ninja Gaiden",
+        "description": "Climb walls, hang from bars and break open orbs to pair an upgraded sword with a five-part laser."
+      }
+    }
+  ]
+}

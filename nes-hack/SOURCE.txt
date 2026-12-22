@@ -1,0 +1,12 @@
+FC hacked games web release
+
+Mesen Community Edition browser engine: GPL-3.0-or-later.
+The application license is included in LICENSE.
+
+Browser engine corresponding build source and instructions: engine-source.zip
+The shared player/catalog JavaScript, CSS and HTML are served directly.
+Unmodified upstream engine source and third-party notices:
+https://github.com/nesdev-org/MesenCE/tree/a8e5d0239631bb5e13103f517e582f5e5bf599e0
+
+Engine build source archive SHA256: 90002517b3c2b39e742fbe5874c9b408f6bae0b668e0fc0f912d686329a4f72e
+ROMs are game assets and are not covered by the application source license.

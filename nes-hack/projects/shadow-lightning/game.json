@@ -1,0 +1,141 @@
+{
+  "id": "shadow-lightning",
+  "version": "1.0.1",
+  "title": "赤影战士 · 高频闪电版",
+  "subtitle": "持续闪电 · 满级武器切换",
+  "note": "选择 1 PLAYER 开始。闪电初始关闭，按左 Shift + J 开启，再按一次关闭。闪电不耗血，左 Shift + K 的必杀技会消耗生命值。\n左右移动时自动加速。抓住平台底部时，按上可翻上平台，按跳跃键可松手。",
+  "controls": [
+    {
+      "player": "1P",
+      "label": "移动 / 自动加速",
+      "keys": [
+        "W",
+        "A",
+        "S",
+        "D"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "攻击 / 跳跃",
+      "keys": [
+        "J",
+        "K"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "开始 / 暂停",
+      "keys": [
+        "Enter"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "选择 / 组合键",
+      "keys": [
+        "ShiftLeft"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "闪电开关",
+      "keys": [
+        "ShiftLeft",
+        "J"
+      ],
+      "touch": true
+    },
+    {
+      "player": "1P",
+      "label": "切换武器",
+      "keys": [
+        "ShiftLeft",
+        "W"
+      ],
+      "touch": true
+    },
+    {
+      "player": "1P",
+      "label": "耗血必杀",
+      "keys": [
+        "ShiftLeft",
+        "K"
+      ],
+      "touch": true
+    }
+  ],
+  "controllerBindings": [
+    {
+      "port": 0,
+      "Up": [
+        "KeyW"
+      ],
+      "Down": [
+        "KeyS"
+      ],
+      "Left": [
+        "KeyA"
+      ],
+      "Right": [
+        "KeyD"
+      ],
+      "B": [
+        "KeyJ"
+      ],
+      "A": [
+        "KeyK"
+      ],
+      "Start": [
+        "Enter"
+      ],
+      "Select": [
+        "ShiftLeft"
+      ]
+    }
+  ],
+  "schemaVersion": 1,
+  "rom": "game.nes",
+  "romSha256": "3ede04a9145cc9dbb5613e2afdf05c6c8ab77ecc2cc286a708153dfe8b3cae9d",
+  "lua": "game.47b9677fcfdf.lua",
+  "sourceSha256": "9dc21a96a12cccdb98066fdf7364e34f47375ef7350db0555662e38e7815f755",
+  "outputSha256": "47b9677fcfdf7fb0f6d201d4136c416add8e5cbbdcc615c31f584623b4d92dad",
+  "obfuscation": {
+    "tool": "nes-hack-lua-obfuscate",
+    "version": "1.0.0",
+    "profile": "local-rename-v1",
+    "seed": "deterministic"
+  },
+  "sharedVersion": "61cdecf44155",
+  "description": "边跑跳边用闪电攻击周围敌人，随时切换满级的刀、锚、炸弹和飞镖。",
+  "touchLabels": {
+    "a": "跳跃",
+    "b": "攻击",
+    "combo-1": "闪电",
+    "combo-2": "换武器",
+    "combo-3": "必杀"
+  },
+  "en": {
+    "title": "Shadow of the Ninja · Lightning Storm",
+    "subtitle": "Continuous lightning · Max-level weapons",
+    "description": "Run and jump while lightning strikes nearby enemies. Switch between sword, anchor, bombs and throwing stars.",
+    "note": "Choose 1 PLAYER. Lightning starts off. Press Left Shift + J to toggle it. Lightning costs no health, but the special move on Left Shift + K does.\nYou speed up as you move left or right. When hanging under a platform, press Up to climb onto it or press Jump again to let go.",
+    "controls": [
+      "Move / Speed up",
+      "Attack / Jump",
+      "Start / Pause",
+      "Select / Modifier",
+      "Toggle lightning",
+      "Switch weapon",
+      "Special (costs HP)"
+    ],
+    "family": "Shadow of the Ninja",
+    "touchLabels": {
+      "a": "Jump",
+      "b": "Attack",
+      "combo-1": "Lightning",
+      "combo-2": "Weapon",
+      "combo-3": "Special"
+    }
+  }
+}

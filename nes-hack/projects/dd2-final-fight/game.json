@@ -1,0 +1,152 @@
+{
+  "id": "dd2-final-fight",
+  "version": "0.10.0",
+  "title": "双截龙2 · 快打旋风版",
+  "family": "双截龙2",
+  "subtitle": "三人轮换 · 万分解锁绝招",
+  "description": "在 Cody、Guy 和 Haggar 之间切换，用抓投和旋风攻击突围，攒够一万分解锁三人的绝招。",
+  "note": "选择单人游戏。站稳后松开方向键，按左 Shift + J 切换角色。\n贴近敌人继续前进即可抓住。原地按 J 抓击，方向键 + J 背摔，按 K 带人起跳。旋风攻击首次命中消耗半格血。\n达到 10,000 分后，在地面按左 Shift + K 发动绝招。Cody 发气功波，Guy 两段横扫，Haggar 向前飞扑。",
+  "controls": [
+    {
+      "player": "1P",
+      "label": "移动",
+      "keys": [
+        "W",
+        "A",
+        "S",
+        "D",
+        "ArrowUp",
+        "ArrowLeft",
+        "ArrowDown",
+        "ArrowRight"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "拳击 / 空中飞踢 / 抓击",
+      "keys": [
+        "J"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "跳跃 / 带人起跳",
+      "keys": [
+        "K"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "旋风攻击",
+      "keys": [
+        "J",
+        "K"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "选择 / 组合键",
+      "keys": [
+        "ShiftLeft"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "站稳后切换角色",
+      "keys": [
+        "ShiftLeft",
+        "J"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "绝招（10,000 分解锁）",
+      "keys": [
+        "ShiftLeft",
+        "K"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "开始 / 暂停",
+      "keys": [
+        "Enter"
+      ]
+    }
+  ],
+  "controllerBindings": [
+    {
+      "port": 0,
+      "Up": [
+        "KeyW",
+        "ArrowUp"
+      ],
+      "Down": [
+        "KeyS",
+        "ArrowDown"
+      ],
+      "Left": [
+        "KeyA",
+        "ArrowLeft"
+      ],
+      "Right": [
+        "KeyD",
+        "ArrowRight"
+      ],
+      "B": [
+        "KeyJ"
+      ],
+      "A": [
+        "KeyK"
+      ],
+      "Select": [
+        "ShiftLeft"
+      ],
+      "Start": [
+        "Enter"
+      ]
+    }
+  ],
+  "schemaVersion": 1,
+  "rom": "game.nes",
+  "romSha256": "0d2d2bd07613848163c7e985dba66c07ca445f955bd65174578347f7e628272b",
+  "lua": "game.7f472d5efb9f.lua",
+  "sourceSha256": "89ed19f5c96f7cf0949ddc496f61861d678404434e6428a4144509a02bdbda79",
+  "outputSha256": "7f472d5efb9f9cd28c6a621bd086b1edd934a5d68ca0ff3d03efc18474599172",
+  "obfuscation": {
+    "tool": "nes-hack-lua-obfuscate",
+    "version": "1.0.0",
+    "profile": "local-rename-v1",
+    "seed": "deterministic"
+  },
+  "sharedVersion": "61cdecf44155",
+  "touchLabels": {
+    "a": "跳跃",
+    "b": "拳击",
+    "combo-1": "换角色",
+    "combo-2": "绝招"
+  },
+  "en": {
+    "title": "Double Dragon II · Final Fight",
+    "subtitle": "Three fighters · Specials at 10,000 points",
+    "description": "Switch between Cody, Guy and Haggar. Fight through crowds with throws and spin attacks to unlock all three special moves.",
+    "note": "Choose 1 PLAYER. Stand still and press Left Shift + J to switch fighters.\nWalk into an enemy to grab them. Tap J to strike, press a direction + J to throw, or press K to jump with them. Each spin costs half a health segment on its first hit.\nAt 10,000 points, press Left Shift + K on the ground. Cody fires an energy wave, Guy sweeps twice and Haggar dives forward.",
+    "controls": [
+      "Move",
+      "Punch / Flying kick / Grab strike",
+      "Jump / Jump with enemy",
+      "Spin attack",
+      "Select / Combo modifier",
+      "Switch fighters while standing still",
+      "Special move at 10,000 points",
+      "Start / Pause"
+    ],
+    "family": "Double Dragon II",
+    "touchLabels": {
+      "a": "Jump",
+      "b": "Punch",
+      "combo-1": "Switch",
+      "combo-2": "Special"
+    }
+  }
+}

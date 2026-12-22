@@ -1,0 +1,158 @@
+{
+  "id": "shadow-battle-tank-iron",
+  "version": "0.1.3",
+  "title": "坦克赤影战士-子弹穿铁版",
+  "subtitle": "三星穿铁 · 破墙开路",
+  "description": "驾驶坦克收集三颗星，轰开坚硬的墙壁，给自己和队友打出一条新路。",
+  "note": "双人游玩时按 Enter 跳过开场，左 Shift 选 2 PLAYER，按 Enter 进入 PLAYER SELECT，再按 Enter 确认。2P 请开启 Num Lock。\n受击后坦克爆炸，失去武器升级。血条最多 16 格，一击可能扣掉多格。还有血量就能重生。小补给恢复 4 格，大补给和击败首领都能补满血量。",
+  "controls": [
+    {
+      "player": "1P",
+      "label": "移动",
+      "keys": [
+        "W",
+        "A",
+        "S",
+        "D"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "射击",
+      "keys": [
+        "J"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "开始 / 暂停",
+      "keys": [
+        "Enter"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "选择人数",
+      "keys": [
+        "ShiftLeft"
+      ]
+    },
+    {
+      "player": "2P",
+      "label": "移动",
+      "keys": [
+        "ArrowUp",
+        "ArrowLeft",
+        "ArrowDown",
+        "ArrowRight"
+      ]
+    },
+    {
+      "player": "2P",
+      "label": "射击",
+      "keys": [
+        "Numpad2"
+      ]
+    },
+    {
+      "player": "2P",
+      "label": "开始",
+      "keys": [
+        "Numpad9"
+      ]
+    },
+    {
+      "player": "2P",
+      "label": "选择",
+      "keys": [
+        "Numpad8"
+      ]
+    }
+  ],
+  "controllerBindings": [
+    {
+      "port": 0,
+      "Up": [
+        "KeyW"
+      ],
+      "Down": [
+        "KeyS"
+      ],
+      "Left": [
+        "KeyA"
+      ],
+      "Right": [
+        "KeyD"
+      ],
+      "B": [
+        "KeyJ"
+      ],
+      "Start": [
+        "Enter"
+      ],
+      "Select": [
+        "ShiftLeft"
+      ]
+    },
+    {
+      "port": 1,
+      "Up": [
+        "ArrowUp"
+      ],
+      "Down": [
+        "ArrowDown"
+      ],
+      "Left": [
+        "ArrowLeft"
+      ],
+      "Right": [
+        "ArrowRight"
+      ],
+      "B": [
+        "Numpad2"
+      ],
+      "Start": [
+        "Numpad9"
+      ],
+      "Select": [
+        "Numpad8"
+      ]
+    }
+  ],
+  "schemaVersion": 1,
+  "rom": "game.nes",
+  "romSha256": "3ede04a9145cc9dbb5613e2afdf05c6c8ab77ecc2cc286a708153dfe8b3cae9d",
+  "lua": "game.fa23a97ae7b8.lua",
+  "sourceSha256": "0a09bf1bf60d007fd94becc32589202849c12b8c9cc68e9431df14b76456703b",
+  "outputSha256": "fa23a97ae7b853fd244bc940e3a8a50524b71117339d85eb4fb059b40dbdd525",
+  "obfuscation": {
+    "tool": "nes-hack-lua-obfuscate",
+    "version": "1.0.0",
+    "profile": "local-rename-v1",
+    "seed": "deterministic"
+  },
+  "sharedVersion": "61cdecf44155",
+  "touchLabels": {
+    "b": "射击"
+  },
+  "en": {
+    "title": "Shadow of the Ninja · Steel Breaker",
+    "subtitle": "Three stars · Steel-breaking shells",
+    "description": "Collect three stars to blast through solid walls and open new routes for your tank and your partner.",
+    "note": "For co-op, press Enter to skip the intro and Left Shift to pick 2 PLAYER. Press Enter twice to start. Turn on Num Lock for 2P.\nA hit destroys your tank, strips its upgrades and can cost several of your 16 health segments. You respawn while you have health left. Small pickups restore 4 segments. Large pickups and boss victories refill the bar.",
+    "controls": [
+      "Move",
+      "Fire",
+      "Start / Pause",
+      "Player count",
+      "Move",
+      "Fire",
+      "Start",
+      "Select"
+    ],
+    "family": "Shadow of the Ninja",
+    "touchLabels": {
+      "b": "Fire"
+    }
+  }
+}

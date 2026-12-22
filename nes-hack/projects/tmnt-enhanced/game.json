@@ -1,0 +1,168 @@
+{
+  "id": "tmnt-enhanced",
+  "version": "1.0.0",
+  "title": "忍者神龟格斗 · 龙珠增强版",
+  "subtitle": "双倍耐久 · 龙珠五连发",
+  "note": "选 VS PLAYER 对战时，双方都要在设置页按开始键。1P 按 Enter，2P 开启 Num Lock 后按小键盘 9。\n屏幕上方显示余珠数和持珠箭头。持珠时输入「下 → 斜前下 → 前 + B」，最多连发五颗。前方以角色朝向为准。",
+  "controls": [
+    {
+      "player": "1P",
+      "label": "移动 / 输入招式",
+      "keys": [
+        "W",
+        "A",
+        "S",
+        "D"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "攻击 B / 攻击 A",
+      "keys": [
+        "J",
+        "K"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "开始 / 暂停",
+      "keys": [
+        "Enter"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "选择",
+      "keys": [
+        "ShiftLeft"
+      ]
+    },
+    {
+      "player": "2P",
+      "label": "移动 / 输入招式",
+      "keys": [
+        "ArrowUp",
+        "ArrowLeft",
+        "ArrowDown",
+        "ArrowRight"
+      ]
+    },
+    {
+      "player": "2P",
+      "label": "攻击 B / 攻击 A",
+      "keys": [
+        "Numpad2",
+        "Numpad3"
+      ]
+    },
+    {
+      "player": "2P",
+      "label": "开始",
+      "keys": [
+        "Numpad9"
+      ]
+    },
+    {
+      "player": "2P",
+      "label": "选择",
+      "keys": [
+        "Numpad8"
+      ]
+    }
+  ],
+  "controllerBindings": [
+    {
+      "port": 0,
+      "Up": [
+        "KeyW"
+      ],
+      "Down": [
+        "KeyS"
+      ],
+      "Left": [
+        "KeyA"
+      ],
+      "Right": [
+        "KeyD"
+      ],
+      "B": [
+        "KeyJ"
+      ],
+      "A": [
+        "KeyK"
+      ],
+      "Start": [
+        "Enter"
+      ],
+      "Select": [
+        "ShiftLeft"
+      ]
+    },
+    {
+      "port": 1,
+      "Up": [
+        "ArrowUp"
+      ],
+      "Down": [
+        "ArrowDown"
+      ],
+      "Left": [
+        "ArrowLeft"
+      ],
+      "Right": [
+        "ArrowRight"
+      ],
+      "B": [
+        "Numpad2"
+      ],
+      "A": [
+        "Numpad3"
+      ],
+      "Start": [
+        "Numpad9"
+      ],
+      "Select": [
+        "Numpad8"
+      ]
+    }
+  ],
+  "schemaVersion": 1,
+  "rom": "game.nes",
+  "romSha256": "b70ba5149d731333c86521f519eac23c9e904ebf475ed436995e3d91a910698f",
+  "lua": "game.a9293019d57f.lua",
+  "sourceSha256": "c4e4e876790ca2e56815169da6175de3b68938b6e71374d0da19b2edec11934c",
+  "outputSha256": "a9293019d57f081a4a80060764c04912982d65a2262ba26a72c1ff01ebd42895",
+  "obfuscation": {
+    "tool": "nes-hack-lua-obfuscate",
+    "version": "1.0.0",
+    "profile": "local-rename-v1",
+    "seed": "deterministic"
+  },
+  "sharedVersion": "61cdecf44155",
+  "description": "每回合双方各有五颗龙珠，抓准对手露出破绽的瞬间一口气连发。",
+  "touchLabels": {
+    "a": "攻击 A",
+    "b": "攻击 B"
+  },
+  "en": {
+    "title": "TMNT Tournament Fighters · Dragon Orbs",
+    "subtitle": "Double health · Five-orb bursts",
+    "description": "Each fighter starts every round with five orbs. Wait for an opening and fire them in one burst.",
+    "note": "In VS PLAYER, both players must press Start on the setup screen. 1P presses Enter. 2P turns on Num Lock and presses Numpad 9.\nWatch the orb counter. When the arrow appears, roll Down → Down-Forward → Forward + B to fire up to five orbs. Forward is the direction you face.",
+    "controls": [
+      "Move / Special inputs",
+      "Attack B / Attack A",
+      "Start / Pause",
+      "Select",
+      "Move / Special inputs",
+      "Attack B / Attack A",
+      "Start",
+      "Select"
+    ],
+    "family": "TMNT Tournament Fighters",
+    "touchLabels": {
+      "a": "Hit A",
+      "b": "Hit B"
+    }
+  }
+}

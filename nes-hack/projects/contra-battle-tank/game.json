@@ -1,0 +1,219 @@
+{
+  "id": "contra-battle-tank",
+  "version": "0.1.4",
+  "title": "魂斗罗 · 坦克版",
+  "subtitle": "四向坦克 · 七星升级 · 三束散弹",
+  "description": "驾驶坦克穿过丛林和基地，拾星提升移速与火力，用三束散弹压制敌军。",
+  "note": "坦克可上下左右移动，向下穿过薄平台。进入基地后，击破目标解除电网。触屏请选择 1 PLAYER，双人游戏时 2P 请开启 Num Lock。\n三星起伤害翻倍，四星双发、五星三发平行弹，六星起发射三束散弹。三星至六星移速提高 12.5%，七星提高 25%。\n两人独立升级，过关保留星级，阵亡降两星。B 提供短暂无敌，R 加一命，炸弹清屏。",
+  "controls": [
+    {
+      "player": "1P",
+      "label": "四向移动",
+      "keys": [
+        "W",
+        "A",
+        "S",
+        "D"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "射击",
+      "keys": [
+        "J"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "A 键（无需跳跃）",
+      "keys": [
+        "K"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "开始 / 暂停",
+      "keys": [
+        "Enter"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "选择人数",
+      "keys": [
+        "ShiftLeft"
+      ]
+    },
+    {
+      "player": "2P",
+      "label": "四向移动",
+      "keys": [
+        "ArrowUp",
+        "ArrowLeft",
+        "ArrowDown",
+        "ArrowRight"
+      ]
+    },
+    {
+      "player": "2P",
+      "label": "射击",
+      "keys": [
+        "Numpad2"
+      ]
+    },
+    {
+      "player": "2P",
+      "label": "A 键（无需跳跃）",
+      "keys": [
+        "Numpad3"
+      ]
+    },
+    {
+      "player": "2P",
+      "label": "开始",
+      "keys": [
+        "Numpad9"
+      ]
+    },
+    {
+      "player": "2P",
+      "label": "选择",
+      "keys": [
+        "Numpad8"
+      ]
+    }
+  ],
+  "controllerBindings": [
+    {
+      "port": 0,
+      "Up": [
+        "KeyW"
+      ],
+      "Down": [
+        "KeyS"
+      ],
+      "Left": [
+        "KeyA"
+      ],
+      "Right": [
+        "KeyD"
+      ],
+      "B": [
+        "KeyJ"
+      ],
+      "A": [
+        "KeyK"
+      ],
+      "Start": [
+        "Enter"
+      ],
+      "Select": [
+        "ShiftLeft"
+      ]
+    },
+    {
+      "port": 1,
+      "Up": [
+        "ArrowUp"
+      ],
+      "Down": [
+        "ArrowDown"
+      ],
+      "Left": [
+        "ArrowLeft"
+      ],
+      "Right": [
+        "ArrowRight"
+      ],
+      "B": [
+        "Numpad2"
+      ],
+      "A": [
+        "Numpad3"
+      ],
+      "Start": [
+        "Numpad9"
+      ],
+      "Select": [
+        "Numpad8"
+      ]
+    }
+  ],
+  "touchControls": [
+    {
+      "player": "1P",
+      "label": "四向移动",
+      "keys": [
+        "W",
+        "A",
+        "S",
+        "D"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "射击",
+      "keys": [
+        "J"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "开始 / 暂停",
+      "keys": [
+        "Enter"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "选择人数",
+      "keys": [
+        "ShiftLeft"
+      ]
+    }
+  ],
+  "schemaVersion": 1,
+  "rom": "game.nes",
+  "romSha256": "26541a5550ee22deeb3d5484e4a96130219b58cff74d068fb1eb6567fa5e5519",
+  "lua": "game.c6691502374c.lua",
+  "sourceSha256": "071be97cb686c975f28d46e48da7ee7f0b2884ecb79de8399b31d5b160ee2a41",
+  "outputSha256": "c6691502374ca0b727a32bcf4f2f52830022bb192070fe4e4591073e448e5115",
+  "obfuscation": {
+    "tool": "nes-hack-lua-obfuscate",
+    "version": "1.0.0",
+    "profile": "local-rename-v1",
+    "seed": "deterministic"
+  },
+  "sharedVersion": "61cdecf44155",
+  "touchLabels": {
+    "b": "射击"
+  },
+  "en": {
+    "title": "Contra · Tank Edition",
+    "subtitle": "Four-way movement · Seven stars · Three-way spread",
+    "description": "Drive through jungles and bases, collecting stars to boost speed and firepower. Sweep enemy lines with a three-way spread.",
+    "note": "Move in four directions and drive down through thin platforms. Inside bases, destroy targets to shut off the electric barriers. Choose 1 PLAYER on touchscreens. Turn on Num Lock for 2P.\nThree stars double damage. Four and five give you two and three parallel shots. Six unlock a three-way spread. Speed rises by 12.5% at three to six stars and 25% at seven.\nEach player keeps stars between stages and loses two on death. B grants brief invincibility, R adds a life and bombs clear the screen.",
+    "controls": [
+      "Move in four directions",
+      "Fire",
+      "A (no jump needed)",
+      "Start / Pause",
+      "Player count",
+      "Move in four directions",
+      "Fire",
+      "A (no jump needed)",
+      "Start",
+      "Select"
+    ],
+    "touchControls": [
+      "Move in four directions",
+      "Fire",
+      "Start / Pause",
+      "Player count"
+    ],
+    "family": "Contra",
+    "touchLabels": {
+      "b": "Fire"
+    }
+  }
+}

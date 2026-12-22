@@ -1,0 +1,230 @@
+{
+  "id": "superc-inverted",
+  "version": "0.1.1",
+  "title": "魂倒罗2",
+  "family": "魂斗罗2",
+  "subtitle": "反向射击 · 单人或双人",
+  "description": "向右跑，朝左打。落地、腾空和俯视关各有一套瞄准规则，双人也要一起倒着打。",
+  "note": "标题画面按左 Shift 选择人数。2P 使用数字小键盘，需开启 Num Lock。触屏请选择 1 PLAYER。\n横版关左右移动时朝背后射击。地面按上卧倒，开火却朝上。按下抬枪，开火则从脚边平射。地面斜射只反转左右，下 + 跳跃可穿过薄平台。\n空中射击上下、左右都反转，按右上会打向左下。俯视关移动和射击方向始终相反。",
+  "controls": [
+    {
+      "player": "1P",
+      "label": "移动 / 反向瞄准",
+      "keys": [
+        "W",
+        "A",
+        "S",
+        "D"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "射击",
+      "keys": [
+        "J"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "跳跃",
+      "keys": [
+        "K"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "开始 / 暂停",
+      "keys": [
+        "Enter"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "选择单人或双人",
+      "keys": [
+        "ShiftLeft"
+      ]
+    },
+    {
+      "player": "2P",
+      "label": "移动 / 反向瞄准",
+      "keys": [
+        "ArrowUp",
+        "ArrowLeft",
+        "ArrowDown",
+        "ArrowRight"
+      ]
+    },
+    {
+      "player": "2P",
+      "label": "射击",
+      "keys": [
+        "Numpad2"
+      ]
+    },
+    {
+      "player": "2P",
+      "label": "跳跃",
+      "keys": [
+        "Numpad3"
+      ]
+    },
+    {
+      "player": "2P",
+      "label": "开始",
+      "keys": [
+        "Numpad9"
+      ]
+    },
+    {
+      "player": "2P",
+      "label": "选择",
+      "keys": [
+        "Numpad8"
+      ]
+    }
+  ],
+  "controllerBindings": [
+    {
+      "port": 0,
+      "Up": [
+        "KeyW"
+      ],
+      "Down": [
+        "KeyS"
+      ],
+      "Left": [
+        "KeyA"
+      ],
+      "Right": [
+        "KeyD"
+      ],
+      "B": [
+        "KeyJ"
+      ],
+      "A": [
+        "KeyK"
+      ],
+      "Start": [
+        "Enter"
+      ],
+      "Select": [
+        "ShiftLeft"
+      ]
+    },
+    {
+      "port": 1,
+      "Up": [
+        "ArrowUp"
+      ],
+      "Down": [
+        "ArrowDown"
+      ],
+      "Left": [
+        "ArrowLeft"
+      ],
+      "Right": [
+        "ArrowRight"
+      ],
+      "B": [
+        "Numpad2"
+      ],
+      "A": [
+        "Numpad3"
+      ],
+      "Start": [
+        "Numpad9"
+      ],
+      "Select": [
+        "Numpad8"
+      ]
+    }
+  ],
+  "touchControls": [
+    {
+      "player": "1P",
+      "label": "移动 / 反向瞄准",
+      "keys": [
+        "W",
+        "A",
+        "S",
+        "D"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "射击",
+      "keys": [
+        "J"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "跳跃",
+      "keys": [
+        "K"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "开始 / 暂停",
+      "keys": [
+        "Enter"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "选择人数",
+      "keys": [
+        "ShiftLeft"
+      ]
+    }
+  ],
+  "schemaVersion": 1,
+  "rom": "game.nes",
+  "romSha256": "3f47051315209efcd3465f26f07496a5d65a9db88ebe504b5982a81314cd8036",
+  "lua": "game.3410a9751fb1.lua",
+  "sourceSha256": "333dde142a09476c98a92ebc665d711aee279083c1f95e8d30b7b7cb0d342351",
+  "outputSha256": "3410a9751fb114c0719f3633eaca922166a1eca2b465018722273d89433909d7",
+  "obfuscation": {
+    "tool": "nes-hack-lua-obfuscate",
+    "version": "1.0.0",
+    "profile": "local-rename-v1",
+    "seed": "deterministic"
+  },
+  "sharedVersion": "61cdecf44155",
+  "touchLabels": {
+    "a": "跳跃",
+    "b": "射击"
+  },
+  "en": {
+    "title": "Super C · Reverse Fire",
+    "subtitle": "Reversed aim · Solo or local co-op",
+    "description": "Run right and fire left. Learn how your aim changes on the ground, in midair and in overhead stages, solo or with a partner.",
+    "note": "Press Left Shift on the title screen to choose one or two players. Enable Num Lock for 2P. On touchscreens, select 1 PLAYER.\nWhen moving left or right, you fire backward. On the ground, hold Up to lie down and shoot upward. Hold Down to raise your gun and shoot at foot level. Diagonals reverse only left and right. Down + Jump drops through thin platforms.\nMidair shots reverse both directions. Up-right fires down-left. In overhead stages, you fire opposite your movement.",
+    "controls": [
+      "Move / Reverse aim",
+      "Fire",
+      "Jump",
+      "Start / Pause",
+      "Choose one or two players",
+      "Move / Reverse aim",
+      "Fire",
+      "Jump",
+      "Start",
+      "Select"
+    ],
+    "touchControls": [
+      "Move / Reverse aim",
+      "Fire",
+      "Jump",
+      "Start / Pause",
+      "Choose player count"
+    ],
+    "family": "Super C",
+    "touchLabels": {
+      "a": "Jump",
+      "b": "Fire"
+    }
+  }
+}

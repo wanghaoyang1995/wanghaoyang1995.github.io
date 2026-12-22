@@ -1,0 +1,176 @@
+{
+  "id": "contra-sight",
+  "title": "魂斗罗1-光枪版",
+  "version": "0.1.7",
+  "family": "魂斗罗",
+  "subtitle": "第一视角 · 点按或十字键瞄准",
+  "description": "瞄准敌人，优先击落逼近的红弹。用散弹拦截成群子弹，或用激光沿直线扫清威胁。",
+  "note": "选择 1 PLAYER。游戏中按 Select（左 Shift）切换模式。\n点按模式（默认）　点画面或按鼠标左键射击、拾取道具。按住 → 或 D 前进，瀑布关同键上行。按 ↑ / ↓ 或 W / S 切枪，右键或 A（K）换弹。\n手柄模式　画面自动推进，十字键或 WASD 移动准星，B（J）射击，轻按 A（K）换弹。按住 A 再按 ↑ / ↓ 切枪。\n红弹越大，离你越近。弹药不足时，开火可触发换弹。开局 3 条命，每条命 6 格血。N、S、L 每枪分别消耗 1、2、3 发。捡到 S 或 L 会立即装备。R 将弹匣从 20 发扩至 30、40 发，F 加快换弹，M 回复 3 格血（上限 6 格），B 暂时无敌。",
+  "controls": [
+    {
+      "player": "1P",
+      "label": "开始 / 暂停",
+      "keys": [
+        "Enter"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "切换点按与手柄模式（Select）",
+      "keys": [
+        "ShiftLeft"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "点按模式 · 按住前进",
+      "keys": [
+        "D",
+        "ArrowRight"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "点按模式 · 切换已获得的枪",
+      "keys": [
+        "W",
+        "S",
+        "ArrowUp",
+        "ArrowDown"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "手柄模式 · 移动准星",
+      "keys": [
+        "W",
+        "A",
+        "S",
+        "D",
+        "ArrowUp",
+        "ArrowLeft",
+        "ArrowDown",
+        "ArrowRight"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "手柄模式 · 射击（B）",
+      "keys": [
+        "J"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "换弹（A）",
+      "keys": [
+        "K"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "手柄模式 · 按住 K 再按上或下切枪",
+      "keys": [
+        "K",
+        "W",
+        "S"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "连发 B / 连发 A",
+      "keys": [
+        "U",
+        "I"
+      ]
+    }
+  ],
+  "pointerInput": "sight",
+  "controllerBindings": [
+    {
+      "port": 0,
+      "Up": [
+        "KeyW",
+        "ArrowUp"
+      ],
+      "Down": [
+        "KeyS",
+        "ArrowDown"
+      ],
+      "Left": [
+        "KeyA",
+        "ArrowLeft"
+      ],
+      "Right": [
+        "KeyD",
+        "ArrowRight"
+      ],
+      "B": [
+        "KeyJ"
+      ],
+      "A": [
+        "KeyK"
+      ],
+      "TurboB": [
+        "KeyU"
+      ],
+      "TurboA": [
+        "KeyI"
+      ],
+      "Select": [
+        "ShiftLeft"
+      ],
+      "Start": [
+        "Enter"
+      ]
+    }
+  ],
+  "schemaVersion": 1,
+  "rom": "game.nes",
+  "romSha256": "26541a5550ee22deeb3d5484e4a96130219b58cff74d068fb1eb6567fa5e5519",
+  "lua": "game.8790587635e3.lua",
+  "desktopSourceSha256": "aeb9101c8bb3ab015750b3b4c0a5d0b61d11325b54a43a2fe37e4c5d17999eb9",
+  "sourceSha256": "66fc18b118ac220b56f3a357f4e97802e02b30143882ba8c5826570403234114",
+  "outputSha256": "8790587635e3e75ae1694babd981b9735ebcb461870e24d1d7f14767d03df5e3",
+  "obfuscation": {
+    "tool": "nes-hack-lua-obfuscate",
+    "version": "1.0.0",
+    "profile": "local-rename-v1",
+    "seed": "deterministic"
+  },
+  "sharedVersion": "e52a65a6d728",
+  "touchLabels": {
+    "a": "A",
+    "b": "B",
+    "turbo-a": "TA",
+    "turbo-b": "TB",
+    "start": "START",
+    "select": "SELECT"
+  },
+  "en": {
+    "title": "Contra · Light Gun",
+    "subtitle": "First-person shooting · Pointer or D-pad",
+    "description": "Shoot down incoming red bullets before they reach you. Catch clusters with a spread shot or cut a path through them with a laser.",
+    "note": "Choose 1 PLAYER. Press Select (Left Shift) during play to switch modes.\nPointer mode (default) — Tap or left-click to fire or collect items. Hold → or D to advance or climb the waterfall. Use ↑ / ↓ or W / S to switch weapons. Right-click or press A (K) to reload.\nD-pad mode — The screen scrolls automatically. Aim with the D-pad or WASD, fire with B (J) and tap A (K) to reload. Hold A and press ↑ / ↓ to switch weapons.\nLarger red bullets are closer. Fire with too little ammo to reload. Start with 3 lives and 6 HP each. N, S and L use 1, 2 and 3 rounds per shot. S and L auto-equip. R expands the magazine from 20 to 30, then 40 rounds. F speeds up reloads, M restores 3 HP (up to 6) and B grants brief invincibility.",
+    "controls": [
+      "Start / Pause",
+      "Switch between pointer and D-pad (Select)",
+      "Pointer mode · Hold to advance",
+      "Pointer mode · Switch unlocked weapons",
+      "D-pad mode · Aim",
+      "D-pad mode · Shoot (B)",
+      "Reload (A)",
+      "D-pad mode · Hold K and press up or down to switch weapons",
+      "Turbo B / Turbo A"
+    ],
+    "family": "Contra",
+    "touchLabels": {
+      "a": "A",
+      "b": "B",
+      "turbo-a": "TA",
+      "turbo-b": "TB",
+      "start": "START",
+      "select": "SELECT"
+    }
+  }
+}

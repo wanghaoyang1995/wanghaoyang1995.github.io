@@ -1,0 +1,219 @@
+{
+  "id": "superc-battle-tank",
+  "version": "0.1.9",
+  "title": "魂斗罗2 · 坦克版",
+  "subtitle": "四向坦克 · 七星升级 · 三束散弹",
+  "description": "在横版和俯视关卡中驾驶坦克作战，拾星把单发炮弹升级为三束散弹。",
+  "note": "坦克可上下左右移动，向下穿过薄平台。第五关对准下行通道按住下，让镜头跟着坦克下降。触屏请选择 1 PLAYER，双人游戏时 2P 请开启 Num Lock。\n三星起伤害翻倍，四星双发、五星三发平行弹，六星起发射三束散弹。三星至六星移速提高 12.5%，七星提高 25%。\n两人独立升级，过关保留星级，阵亡降两星。B 提供短暂无敌，R 加一命，炸弹清屏。",
+  "controls": [
+    {
+      "player": "1P",
+      "label": "四向移动",
+      "keys": [
+        "W",
+        "A",
+        "S",
+        "D"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "射击",
+      "keys": [
+        "J"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "A 键（无需跳跃）",
+      "keys": [
+        "K"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "开始 / 暂停",
+      "keys": [
+        "Enter"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "选择人数",
+      "keys": [
+        "ShiftLeft"
+      ]
+    },
+    {
+      "player": "2P",
+      "label": "四向移动",
+      "keys": [
+        "ArrowUp",
+        "ArrowLeft",
+        "ArrowDown",
+        "ArrowRight"
+      ]
+    },
+    {
+      "player": "2P",
+      "label": "射击",
+      "keys": [
+        "Numpad2"
+      ]
+    },
+    {
+      "player": "2P",
+      "label": "A 键（无需跳跃）",
+      "keys": [
+        "Numpad3"
+      ]
+    },
+    {
+      "player": "2P",
+      "label": "开始",
+      "keys": [
+        "Numpad9"
+      ]
+    },
+    {
+      "player": "2P",
+      "label": "选择",
+      "keys": [
+        "Numpad8"
+      ]
+    }
+  ],
+  "controllerBindings": [
+    {
+      "port": 0,
+      "Up": [
+        "KeyW"
+      ],
+      "Down": [
+        "KeyS"
+      ],
+      "Left": [
+        "KeyA"
+      ],
+      "Right": [
+        "KeyD"
+      ],
+      "B": [
+        "KeyJ"
+      ],
+      "A": [
+        "KeyK"
+      ],
+      "Start": [
+        "Enter"
+      ],
+      "Select": [
+        "ShiftLeft"
+      ]
+    },
+    {
+      "port": 1,
+      "Up": [
+        "ArrowUp"
+      ],
+      "Down": [
+        "ArrowDown"
+      ],
+      "Left": [
+        "ArrowLeft"
+      ],
+      "Right": [
+        "ArrowRight"
+      ],
+      "B": [
+        "Numpad2"
+      ],
+      "A": [
+        "Numpad3"
+      ],
+      "Start": [
+        "Numpad9"
+      ],
+      "Select": [
+        "Numpad8"
+      ]
+    }
+  ],
+  "touchControls": [
+    {
+      "player": "1P",
+      "label": "四向移动",
+      "keys": [
+        "W",
+        "A",
+        "S",
+        "D"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "射击",
+      "keys": [
+        "J"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "开始 / 暂停",
+      "keys": [
+        "Enter"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "选择人数",
+      "keys": [
+        "ShiftLeft"
+      ]
+    }
+  ],
+  "schemaVersion": 1,
+  "rom": "game.nes",
+  "romSha256": "3f47051315209efcd3465f26f07496a5d65a9db88ebe504b5982a81314cd8036",
+  "lua": "game.cc30048f0a3d.lua",
+  "sourceSha256": "60efb6cdfac175377074e1db4258aced0864ed68a508f5c8876061fe41f2099f",
+  "outputSha256": "cc30048f0a3d260f3e323638b46910e7c2574ab10635a6512bef512edd12e63b",
+  "obfuscation": {
+    "tool": "nes-hack-lua-obfuscate",
+    "version": "1.0.0",
+    "profile": "local-rename-v1",
+    "seed": "deterministic"
+  },
+  "sharedVersion": "61cdecf44155",
+  "touchLabels": {
+    "b": "射击"
+  },
+  "en": {
+    "title": "Super C · Tank Edition",
+    "subtitle": "Four-way movement · Seven stars · Three-way spread",
+    "description": "Fight through side-scrolling and overhead stages in a tank. Collect stars to turn single shots into a three-way spread.",
+    "note": "Move in four directions and drive down through thin platforms. In Stage 5, line up with a downward chute and hold Down to scroll with the tank. Choose 1 PLAYER on touchscreens. Turn on Num Lock for 2P.\nThree stars double damage. Four and five give you two and three parallel shots. Six unlock a three-way spread. Speed rises by 12.5% at three to six stars and 25% at seven.\nEach player keeps stars between stages and loses two on death. B grants brief invincibility, R adds a life and bombs clear the screen.",
+    "controls": [
+      "Move in four directions",
+      "Fire",
+      "A (no jump needed)",
+      "Start / Pause",
+      "Player count",
+      "Move in four directions",
+      "Fire",
+      "A (no jump needed)",
+      "Start",
+      "Select"
+    ],
+    "touchControls": [
+      "Move in four directions",
+      "Fire",
+      "Start / Pause",
+      "Player count"
+    ],
+    "family": "Super C",
+    "touchLabels": {
+      "b": "Fire"
+    }
+  }
+}

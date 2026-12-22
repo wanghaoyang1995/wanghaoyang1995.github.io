@@ -1,0 +1,160 @@
+{
+  "id": "batman-superc",
+  "version": "0.1.7",
+  "title": "蝙蝠侠·魂斗罗2版",
+  "family": "蝙蝠侠",
+  "subtitle": "蹬墙跳 · 共享弹药",
+  "description": "在哥谭的竖井间蹬墙跳跃。机枪无限开火，特种枪械和原作副武器共用弹药。",
+  "note": "回车开始，游戏中按回车切换副武器。轻按再松开左 Shift 可暂停或继续。贴墙后先松开 K，落下时朝墙外再按 K 蹬离。\n按住左 Shift 再按 J 挥拳或使用选中的副武器。弹药上限为 99，补给一次加 30 发，用完自动换回 M。\nM 机枪按住 J 连射。S 为五向散弹，L 为激光，F 按住 J 半秒再松开可打出蓄力火球。R 提高弹速。",
+  "controls": [
+    {
+      "player": "1P",
+      "label": "移动与瞄准",
+      "keys": [
+        "W",
+        "A",
+        "S",
+        "D"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "方向键也可操作",
+      "keys": [
+        "ArrowUp",
+        "ArrowLeft",
+        "ArrowDown",
+        "ArrowRight"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "射击",
+      "keys": [
+        "J"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "跳跃",
+      "keys": [
+        "K"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "连射",
+      "keys": [
+        "U"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "连跳",
+      "keys": [
+        "I"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "开始 / 切换副武器",
+      "keys": [
+        "Enter"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "暂停 / 继续",
+      "keys": [
+        "ShiftLeft"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "拳 / 副武器",
+      "keys": [
+        "ShiftLeft",
+        "J"
+      ]
+    }
+  ],
+  "controllerBindings": [
+    {
+      "port": 0,
+      "Up": [
+        "KeyW",
+        "ArrowUp"
+      ],
+      "Down": [
+        "KeyS",
+        "ArrowDown"
+      ],
+      "Left": [
+        "KeyA",
+        "ArrowLeft"
+      ],
+      "Right": [
+        "KeyD",
+        "ArrowRight"
+      ],
+      "B": [
+        "KeyJ"
+      ],
+      "A": [
+        "KeyK"
+      ],
+      "TurboB": [
+        "KeyU"
+      ],
+      "TurboA": [
+        "KeyI"
+      ],
+      "Select": [
+        "ShiftLeft"
+      ],
+      "Start": [
+        "Enter"
+      ]
+    }
+  ],
+  "schemaVersion": 1,
+  "rom": "game.nes",
+  "romSha256": "39b3982742429e9226de6d1f3eb86adb94fa54e77f416a635fa58a8e7c832093",
+  "lua": "game.e155cdf2f601.lua",
+  "sourceSha256": "e155cdf2f601331cc37217228cbf1d3cf083a1e7570732de3f9a2b3a43e2ecf0",
+  "outputSha256": "e155cdf2f601331cc37217228cbf1d3cf083a1e7570732de3f9a2b3a43e2ecf0",
+  "desktopSourceSha256": "e155cdf2f601331cc37217228cbf1d3cf083a1e7570732de3f9a2b3a43e2ecf0",
+  "sharedVersion": "e52a65a6d728",
+  "touchLabels": {
+    "a": "跳跃",
+    "b": "射击",
+    "turbo-b": "连射",
+    "turbo-a": "连跳",
+    "combo-1": "拳 / 副武器"
+  },
+  "en": {
+    "title": "Batman · Super Contra",
+    "subtitle": "Wall jumps · Shared ammo",
+    "description": "Wall-jump through Gotham. Your machine gun has unlimited ammo. Other guns share a supply with Batman’s weapons.",
+    "note": "Press Enter to start or cycle secondary weapons. Tap and release Left Shift to pause or resume. Release K at a wall, then press away and tap K as you fall.\nHold Left Shift and press J to punch or use the selected weapon. Ammo pickups add 30 rounds, up to 99. You switch to M when empty.\nHold J to fire the M machine gun. S fires a five-way spread and L fires a laser. With F, hold J for half a second and release for a charged fireball. R increases bullet speed.",
+    "controls": [
+      "Move and aim",
+      "Alternate directions",
+      "Fire",
+      "Jump",
+      "Turbo fire",
+      "Turbo jump",
+      "Start / Cycle weapons",
+      "Pause / Resume",
+      "Punch / Weapon"
+    ],
+    "family": "Batman",
+    "touchLabels": {
+      "a": "Jump",
+      "b": "Fire",
+      "turbo-a": "TA",
+      "turbo-b": "TB",
+      "combo-1": "Punch / Weapon"
+    }
+  }
+}

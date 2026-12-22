@@ -1,0 +1,121 @@
+{
+  "id": "contra-coin-rain",
+  "version": "0.5.0",
+  "title": "打金币",
+  "family": "三目童子",
+  "subtitle": "射击升值 · 空中接币",
+  "description": "朝掉落的金币开火，让它们升值。躲开来弹，在金币落地前接住它们。",
+  "note": "用上下键或左 Shift 选模式。计时模式共 10 关，每关要攒够目标金额并活到倒计时结束。自定义模式不限时，上下选择项目，左右调整，弹速设为 0 可关闭该方向的来弹。\n拾取 N、M、S 换枪。金币每中 4 次升值一档，同一发散弹只算一次。面值 1000 的金币闪烁后再中 3 次就会消失。\n按住下方向键卧倒避弹，中弹即失败。暂停时按 J 回标题。",
+  "controls": [
+    {
+      "player": "1P",
+      "label": "移动 / 瞄准 / 调整选项",
+      "keys": [
+        "W",
+        "A",
+        "S",
+        "D",
+        "ArrowUp",
+        "ArrowDown",
+        "ArrowLeft",
+        "ArrowRight"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "按住连射 / 返回",
+      "keys": [
+        "J"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "跳跃 / 确认 / 重试",
+      "keys": [
+        "K"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "开始 / 暂停 / 重试",
+      "keys": [
+        "Enter"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "选择挑战模式",
+      "keys": [
+        "ShiftLeft"
+      ]
+    }
+  ],
+  "controllerBindings": [
+    {
+      "port": 0,
+      "Up": [
+        "KeyW",
+        "ArrowUp"
+      ],
+      "Down": [
+        "KeyS",
+        "ArrowDown"
+      ],
+      "Left": [
+        "KeyA",
+        "ArrowLeft"
+      ],
+      "Right": [
+        "KeyD",
+        "ArrowRight"
+      ],
+      "A": [
+        "KeyK"
+      ],
+      "B": [
+        "KeyJ"
+      ],
+      "Start": [
+        "Enter"
+      ],
+      "Select": [
+        "ShiftLeft"
+      ]
+    }
+  ],
+  "schemaVersion": 1,
+  "rom": "game.nes",
+  "romSha256": "87d10cecf9e2f0419d675a7705b7a797639a751064d02c77f2d77fd862052bfc",
+  "lua": "game.227e8b77202e.lua",
+  "sourceSha256": "bd89f3ac4bceb83ae3de18a767a051109acad340d54fab86942a60e9e16784f7",
+  "outputSha256": "227e8b77202ebb9ed089301867fcabb82b647b37a110d240b81be811ed7f0e84",
+  "obfuscation": {
+    "tool": "nes-hack-lua-obfuscate",
+    "version": "1.0.0",
+    "profile": "local-rename-v1",
+    "seed": "deterministic"
+  },
+  "sharedVersion": "61cdecf44155",
+  "touchLabels": {
+    "a": "跳跃",
+    "b": "射击"
+  },
+  "en": {
+    "title": "Coin Rain",
+    "subtitle": "Shoot coins · Catch them in midair",
+    "description": "Shoot falling coins to raise their value, dodge incoming fire and catch each coin before it hits the ground.",
+    "note": "Pick a mode with Up / Down or Left Shift. In each of 10 timed stages, reach the goal and survive until time runs out. Custom mode has no timer. Pick settings with Up / Down and adjust with Left / Right. Speed 0 disables fire from that direction.\nGrab N, M or S to switch guns. Coins gain value every 4 hits. A spread counts once per coin. A flashing coin worth 1,000 vanishes after 3 more hits.\nHold Down to duck. One hit ends the run. Pause and press J to quit.",
+    "controls": [
+      "Move / Aim / Adjust settings",
+      "Hold to fire / Back",
+      "Jump / Confirm / Retry",
+      "Start / Pause / Retry",
+      "Choose mode"
+    ],
+    "family": "Mitsume ga Tooru",
+    "touchLabels": {
+      "a": "Jump",
+      "b": "Fire"
+    }
+  }
+}

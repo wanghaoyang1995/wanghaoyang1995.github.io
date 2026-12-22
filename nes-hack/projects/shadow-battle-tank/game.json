@@ -1,0 +1,158 @@
+{
+  "id": "shadow-battle-tank",
+  "version": "0.1.1",
+  "title": "赤影战士 · 坦克版",
+  "subtitle": "四向坦克 · 三星火力 · 双人合作",
+  "note": "标题画面用左 Shift 选择人数，按 Enter 开始，在 PLAYER SELECT 再按 Enter 确认。2P 使用小键盘时请开启 Num Lock。\n每人 16 条命。头盔提供保护，炸弹清敌，坦克道具加一命。坦克可以驶出画面再返回，遇到实墙要绕行。",
+  "controls": [
+    {
+      "player": "1P",
+      "label": "移动",
+      "keys": [
+        "W",
+        "A",
+        "S",
+        "D"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "射击",
+      "keys": [
+        "J"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "开始 / 暂停",
+      "keys": [
+        "Enter"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "选择人数",
+      "keys": [
+        "ShiftLeft"
+      ]
+    },
+    {
+      "player": "2P",
+      "label": "移动",
+      "keys": [
+        "ArrowUp",
+        "ArrowLeft",
+        "ArrowDown",
+        "ArrowRight"
+      ]
+    },
+    {
+      "player": "2P",
+      "label": "射击",
+      "keys": [
+        "Numpad2"
+      ]
+    },
+    {
+      "player": "2P",
+      "label": "开始",
+      "keys": [
+        "Numpad9"
+      ]
+    },
+    {
+      "player": "2P",
+      "label": "选择",
+      "keys": [
+        "Numpad8"
+      ]
+    }
+  ],
+  "controllerBindings": [
+    {
+      "port": 0,
+      "Up": [
+        "KeyW"
+      ],
+      "Down": [
+        "KeyS"
+      ],
+      "Left": [
+        "KeyA"
+      ],
+      "Right": [
+        "KeyD"
+      ],
+      "B": [
+        "KeyJ"
+      ],
+      "Start": [
+        "Enter"
+      ],
+      "Select": [
+        "ShiftLeft"
+      ]
+    },
+    {
+      "port": 1,
+      "Up": [
+        "ArrowUp"
+      ],
+      "Down": [
+        "ArrowDown"
+      ],
+      "Left": [
+        "ArrowLeft"
+      ],
+      "Right": [
+        "ArrowRight"
+      ],
+      "B": [
+        "Numpad2"
+      ],
+      "Start": [
+        "Numpad9"
+      ],
+      "Select": [
+        "Numpad8"
+      ]
+    }
+  ],
+  "schemaVersion": 1,
+  "rom": "game.nes",
+  "romSha256": "3ede04a9145cc9dbb5613e2afdf05c6c8ab77ecc2cc286a708153dfe8b3cae9d",
+  "lua": "game.d27a608684e9.lua",
+  "sourceSha256": "2c030f9804653e7aa0120c1982dba54ed6e908260df8dc0bfff7d130b501a610",
+  "outputSha256": "d27a608684e9097f1436a85edf30e393ef721d22265693be597579865f49d69f",
+  "obfuscation": {
+    "tool": "nes-hack-lua-obfuscate",
+    "version": "1.0.0",
+    "profile": "local-rename-v1",
+    "seed": "deterministic"
+  },
+  "sharedVersion": "61cdecf44155",
+  "description": "驾驶坦克攻入忍者关卡，拾星加快弹速和射速，升到三星打出双倍伤害。",
+  "touchLabels": {
+    "b": "射击"
+  },
+  "en": {
+    "title": "Shadow of the Ninja · Tank Edition",
+    "subtitle": "Four-way movement · Three stars · Co-op",
+    "description": "Drive a tank through ninja territory. Stars boost shell speed and firing rate, then double damage at three stars.",
+    "note": "Choose the player count with Left Shift on the title screen. Press Enter to start and again on PLAYER SELECT. Turn on Num Lock for 2P.\nEach player has 16 lives. Helmets shield you, bombs clear enemies and tank pickups grant an extra life. You can drive offscreen and return, but you must go around solid walls.",
+    "controls": [
+      "Move",
+      "Fire",
+      "Start / Pause",
+      "Player count",
+      "Move",
+      "Fire",
+      "Start",
+      "Select"
+    ],
+    "family": "Shadow of the Ninja",
+    "touchLabels": {
+      "b": "Fire"
+    }
+  }
+}

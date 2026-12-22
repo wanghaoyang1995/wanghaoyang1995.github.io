@@ -1,0 +1,129 @@
+{
+  "id": "mitsume-contra",
+  "version": "0.4.0",
+  "title": "三目童子 · 魂斗罗血量版",
+  "subtitle": "六格生命 · 金币买枪",
+  "note": "用 A / D 选 EASY 或 NORMAL，按 Enter 开始。S 卧倒，按住 S 再按 A 或 D 可斜向下瞄准。\n商店里用 A / D 选商品，按 K 查看，再按 K 购买，J 取消。暂停后用 A / D 或左 Shift 换枪。\n按住左 Shift + J 约 2 秒，松开投出红鹰。跳上飞回的红鹰，按住 K 高跳。",
+  "controls": [
+    {
+      "label": "移动 / 瞄准",
+      "keys": [
+        "W",
+        "A",
+        "S",
+        "D"
+      ]
+    },
+    {
+      "label": "射击 / 连射",
+      "keys": [
+        "J",
+        "U"
+      ]
+    },
+    {
+      "label": "跳跃 / 连跳",
+      "keys": [
+        "K",
+        "I"
+      ]
+    },
+    {
+      "label": "开始 / 暂停",
+      "keys": [
+        "Enter"
+      ]
+    },
+    {
+      "label": "选择 / 暂停时换枪",
+      "keys": [
+        "ShiftLeft"
+      ]
+    },
+    {
+      "label": "蓄力投出红鹰",
+      "keys": [
+        "ShiftLeft",
+        "J"
+      ]
+    }
+  ],
+  "controllerBindings": [
+    {
+      "port": 0,
+      "Up": [
+        "KeyW"
+      ],
+      "Down": [
+        "KeyS"
+      ],
+      "Left": [
+        "KeyA"
+      ],
+      "Right": [
+        "KeyD"
+      ],
+      "A": [
+        "KeyK"
+      ],
+      "B": [
+        "KeyJ"
+      ],
+      "TurboA": [
+        "KeyI"
+      ],
+      "TurboB": [
+        "KeyU"
+      ],
+      "Start": [
+        "Enter"
+      ],
+      "Select": [
+        "ShiftLeft"
+      ]
+    }
+  ],
+  "schemaVersion": 1,
+  "rom": "game.nes",
+  "romSha256": "87d10cecf9e2f0419d675a7705b7a797639a751064d02c77f2d77fd862052bfc",
+  "lua": "game.8ef68b1354f5.lua",
+  "sourceSha256": "39886b83f3c54199a1545878f153b4e0ab9f9a20d46e05459739a21d0bbf7b20",
+  "outputSha256": "8ef68b1354f5d10a03a904ad96ad6c4495cf4662bd0345a17f68878cf3a0bfd6",
+  "obfuscation": {
+    "tool": "nes-hack-lua-obfuscate",
+    "version": "1.0.0",
+    "profile": "local-rename-v1",
+    "seed": "deterministic"
+  },
+  "sharedVersion": "61cdecf44155",
+  "description": "用金币买机枪、散弹枪和激光枪，跳上飞回的红鹰，借力跃上高台。",
+  "touchLabels": {
+    "a": "跳跃",
+    "b": "射击",
+    "turbo-b": "连射",
+    "turbo-a": "连跳",
+    "combo-1": "红鹰"
+  },
+  "en": {
+    "title": "Mitsume ga Tooru · Contra Health Mode",
+    "subtitle": "Six health segments · Weapon shops",
+    "description": "Spend coins on a machine gun, shotgun or laser. Ride the returning Red Hawk to reach high ledges.",
+    "note": "Choose EASY or NORMAL with A / D and press Enter. Press S to go prone, or hold S with A or D to aim diagonally down.\nBrowse shops with A / D. Press K to inspect, K again to buy, or J to cancel. Pause and use A / D or Left Shift to switch guns.\nHold Left Shift + J for 2 seconds, then release to throw the Red Hawk. Jump onto it as it returns and hold K to bounce higher.",
+    "controls": [
+      "Move / Aim",
+      "Fire / Rapid fire",
+      "Jump / Auto-jump",
+      "Start / Pause",
+      "Select / Switch guns when paused",
+      "Charge the Red Hawk"
+    ],
+    "family": "Mitsume ga Tooru",
+    "touchLabels": {
+      "a": "Jump",
+      "b": "Fire",
+      "turbo-b": "Auto",
+      "turbo-a": "Auto jump",
+      "combo-1": "Red Hawk"
+    }
+  }
+}

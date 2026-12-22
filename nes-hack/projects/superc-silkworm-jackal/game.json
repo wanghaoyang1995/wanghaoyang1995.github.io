@@ -1,0 +1,258 @@
+{
+  "id": "superc-silkworm-jackal",
+  "version": "0.1.1",
+  "title": "魂斗罗2 · 中东战争赤色要塞融合版",
+  "subtitle": "吉普、直升机与坦克 · 双人独立换车",
+  "description": "横版关卡驾驶吉普跳跃、直升机俯射或坦克开路，俯视关卡可瞄准投弹。",
+  "note": "第一关空降时，吉普着地会损失一命。按选择键 + 射击换成直升机或坦克安全入场。双人可各自换车，2P 请开启 Num Lock。触屏请选择单人。\n横版关卡中，吉普按上、下转炮塔，短按动作键小跳，长按高跳并连续起跳，按「下 + 动作」穿过薄平台。直升机同时按动作和射击改变射向。坦克随朝向开火，第七关可向下射击打通窄道。\n第二、六关驾驶吉普或直升机时，按射击键向上开火，按动作键投弹。吉普可朝八个方向投弹，直升机向前投弹。\n武器最高三级，换车和过关保留，阵亡归零。最终首领要瞄准头部或眼睛。",
+  "controls": [
+    {
+      "player": "1P",
+      "label": "移动 / 转炮塔",
+      "keys": [
+        "W",
+        "A",
+        "S",
+        "D"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "射击",
+      "keys": [
+        "J"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "动作（跳跃 / 调射向 / 投弹）",
+      "keys": [
+        "K"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "切换载具",
+      "keys": [
+        "ShiftLeft",
+        "J"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "选择人数",
+      "keys": [
+        "ShiftLeft"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "开始 / 暂停",
+      "keys": [
+        "Enter"
+      ]
+    },
+    {
+      "player": "2P",
+      "label": "移动 / 转炮塔",
+      "keys": [
+        "ArrowUp",
+        "ArrowLeft",
+        "ArrowDown",
+        "ArrowRight"
+      ]
+    },
+    {
+      "player": "2P",
+      "label": "射击",
+      "keys": [
+        "Numpad2"
+      ]
+    },
+    {
+      "player": "2P",
+      "label": "动作（跳跃 / 调射向 / 投弹）",
+      "keys": [
+        "Numpad3"
+      ]
+    },
+    {
+      "player": "2P",
+      "label": "选择",
+      "keys": [
+        "Numpad8"
+      ]
+    },
+    {
+      "player": "2P",
+      "label": "开始",
+      "keys": [
+        "Numpad9"
+      ]
+    },
+    {
+      "player": "2P",
+      "label": "切换载具",
+      "keys": [
+        "Numpad8",
+        "Numpad2"
+      ]
+    }
+  ],
+  "controllerBindings": [
+    {
+      "port": 0,
+      "Up": [
+        "KeyW"
+      ],
+      "Down": [
+        "KeyS"
+      ],
+      "Left": [
+        "KeyA"
+      ],
+      "Right": [
+        "KeyD"
+      ],
+      "B": [
+        "KeyJ"
+      ],
+      "A": [
+        "KeyK"
+      ],
+      "Start": [
+        "Enter"
+      ],
+      "Select": [
+        "ShiftLeft"
+      ]
+    },
+    {
+      "port": 1,
+      "Up": [
+        "ArrowUp"
+      ],
+      "Down": [
+        "ArrowDown"
+      ],
+      "Left": [
+        "ArrowLeft"
+      ],
+      "Right": [
+        "ArrowRight"
+      ],
+      "B": [
+        "Numpad2"
+      ],
+      "A": [
+        "Numpad3"
+      ],
+      "Start": [
+        "Numpad9"
+      ],
+      "Select": [
+        "Numpad8"
+      ]
+    }
+  ],
+  "touchControls": [
+    {
+      "player": "1P",
+      "label": "移动 / 转炮塔",
+      "keys": [
+        "W",
+        "A",
+        "S",
+        "D"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "射击",
+      "keys": [
+        "J"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "动作（跳跃 / 调射向 / 投弹）",
+      "keys": [
+        "K"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "切换载具",
+      "keys": [
+        "ShiftLeft",
+        "J"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "选择人数",
+      "keys": [
+        "ShiftLeft"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "开始 / 暂停",
+      "keys": [
+        "Enter"
+      ]
+    }
+  ],
+  "schemaVersion": 1,
+  "rom": "game.nes",
+  "romSha256": "3f47051315209efcd3465f26f07496a5d65a9db88ebe504b5982a81314cd8036",
+  "lua": "game.4b0ea19b4c83.lua",
+  "sourceSha256": "469946170599b71e0a2fcbced08877b35bb91aadad12420ff208e532052b4fd2",
+  "outputSha256": "4b0ea19b4c83420490b9ec1bd5d087e34d5477c7bf87b15c0b4acf8eea8c70d3",
+  "obfuscation": {
+    "tool": "nes-hack-lua-obfuscate",
+    "version": "1.0.0",
+    "profile": "local-rename-v1",
+    "seed": "deterministic"
+  },
+  "sharedVersion": "61cdecf44155",
+  "touchLabels": {
+    "a": "动作",
+    "b": "射击",
+    "combo-1": "换车"
+  },
+  "en": {
+    "title": "Super C · Silkworm × Jackal",
+    "subtitle": "Switch vehicles · Solo or co-op",
+    "description": "Jump in the jeep, fire downward from the helicopter or clear a path with the tank. Drop bombs in overhead stages.",
+    "note": "In Stage 1, the jeep crashes on landing. Press Select + Fire to switch to the helicopter or tank before touchdown. Each player switches independently. Turn on Num Lock for 2P. Choose solo on touchscreens.\nIn side view, Up and Down turn the jeep turret. Tap Action to hop, hold for high jumps or use Down + Action to drop through thin platforms. Action + Fire changes helicopter aim. The tank fires where it faces. Shoot down to clear the passage in Stage 7.\nIn Stages 2 and 6, both jeep and helicopter shoot upward. Press Action to bomb in eight directions by jeep or straight ahead by helicopter.\nKeep weapon levels (up to 3) across vehicles and stages. Death resets them. Aim for the final boss’s head or eyes.",
+    "controls": [
+      "Move / Turn turret",
+      "Fire",
+      "Action (jump / aim / bomb)",
+      "Switch vehicles",
+      "Player count",
+      "Start / Pause",
+      "Move / Turn turret",
+      "Fire",
+      "Action (jump / aim / bomb)",
+      "Select",
+      "Start",
+      "Switch vehicles"
+    ],
+    "touchControls": [
+      "Move / Turn turret",
+      "Fire",
+      "Action (jump / aim / bomb)",
+      "Switch vehicles",
+      "Player count",
+      "Start / Pause"
+    ],
+    "family": "Super C",
+    "touchLabels": {
+      "a": "Action",
+      "b": "Fire",
+      "combo-1": "Switch"
+    }
+  }
+}

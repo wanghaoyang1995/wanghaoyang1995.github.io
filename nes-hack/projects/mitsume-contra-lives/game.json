@@ -1,0 +1,129 @@
+{
+  "id": "mitsume-contra-lives",
+  "version": "0.1.1",
+  "title": "三目童子 · 魂斗罗命数版",
+  "subtitle": "六命挑战 · 空降复活",
+  "note": "血条每格代表一条命，最多 6 命。复活落地后无敌约 2 秒。无处降落时回到检查点。补血道具、1UP 和小鸟各补 1 命。\n商店里用 A / D 选商品，按 K 查看，再按 K 购买，J 取消。暂停后用 A / D 或左 Shift 换枪。按住左 Shift + J 蓄力，松开投出红鹰。",
+  "controls": [
+    {
+      "label": "移动 / 瞄准",
+      "keys": [
+        "W",
+        "A",
+        "S",
+        "D"
+      ]
+    },
+    {
+      "label": "射击 / 连射",
+      "keys": [
+        "J",
+        "U"
+      ]
+    },
+    {
+      "label": "跳跃 / 连跳",
+      "keys": [
+        "K",
+        "I"
+      ]
+    },
+    {
+      "label": "开始 / 暂停",
+      "keys": [
+        "Enter"
+      ]
+    },
+    {
+      "label": "选择 / 暂停时换枪",
+      "keys": [
+        "ShiftLeft"
+      ]
+    },
+    {
+      "label": "蓄力投出红鹰",
+      "keys": [
+        "ShiftLeft",
+        "J"
+      ]
+    }
+  ],
+  "controllerBindings": [
+    {
+      "port": 0,
+      "Up": [
+        "KeyW"
+      ],
+      "Down": [
+        "KeyS"
+      ],
+      "Left": [
+        "KeyA"
+      ],
+      "Right": [
+        "KeyD"
+      ],
+      "A": [
+        "KeyK"
+      ],
+      "B": [
+        "KeyJ"
+      ],
+      "TurboA": [
+        "KeyI"
+      ],
+      "TurboB": [
+        "KeyU"
+      ],
+      "Start": [
+        "Enter"
+      ],
+      "Select": [
+        "ShiftLeft"
+      ]
+    }
+  ],
+  "schemaVersion": 1,
+  "rom": "game.nes",
+  "romSha256": "87d10cecf9e2f0419d675a7705b7a797639a751064d02c77f2d77fd862052bfc",
+  "lua": "game.04528c29f619.lua",
+  "sourceSha256": "a379a8e583d39951c4b80d775d95c59c80586c530a8d57695b1365b23c742ae4",
+  "outputSha256": "04528c29f619ec7a4ebe44f8fda01147a4cd278acb2a72ab7643056f541d6206",
+  "obfuscation": {
+    "tool": "nes-hack-lua-obfuscate",
+    "version": "1.0.0",
+    "profile": "local-rename-v1",
+    "seed": "deterministic"
+  },
+  "sharedVersion": "61cdecf44155",
+  "description": "挨一击就掉一条命。空降复活后，趁短暂无敌带着买好的枪继续闯关。",
+  "touchLabels": {
+    "a": "跳跃",
+    "b": "射击",
+    "turbo-b": "连射",
+    "turbo-a": "连跳",
+    "combo-1": "红鹰"
+  },
+  "en": {
+    "title": "Mitsume ga Tooru · Contra Lives Mode",
+    "subtitle": "Six lives · Airborne respawns",
+    "description": "One hit costs a life. Drop back in with your guns and use the brief invincibility to push ahead.",
+    "note": "Each segment is one life, up to 6. You’re invincible for 2 seconds after landing. If there’s no safe spot, you return to the checkpoint. Health pickups, 1UPs and birds each add one life.\nBrowse shops with A / D. Press K to inspect, K again to buy, or J to cancel. Pause and use A / D or Left Shift to switch guns. Hold Left Shift + J to charge, then release to throw the Red Hawk.",
+    "controls": [
+      "Move / Aim",
+      "Fire / Rapid fire",
+      "Jump / Auto-jump",
+      "Start / Pause",
+      "Select / Switch guns when paused",
+      "Charge the Red Hawk"
+    ],
+    "family": "Mitsume ga Tooru",
+    "touchLabels": {
+      "a": "Jump",
+      "b": "Fire",
+      "turbo-b": "Auto",
+      "turbo-a": "Auto jump",
+      "combo-1": "Red Hawk"
+    }
+  }
+}

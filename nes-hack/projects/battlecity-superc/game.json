@@ -1,0 +1,208 @@
+{
+  "id": "battlecity-superc",
+  "version": "0.1.7",
+  "title": "坦克大战疯狂版",
+  "subtitle": "八向射击 · 每关 40 辆敌车",
+  "description": "操纵魂斗罗战士守卫基地，迎击从六处涌来的坦克。敌车最多六辆同时在场，随打随补。",
+  "note": "用左 Shift 选人数，按 Enter 开始。2P 请开启 Num Lock。E 显示本关剩余敌人数。自己的子弹也能摧毁基地，开火时避开它。\n击毁红色闪光坦克或空中道具箱，靠近拾取道具。星星让武器按 N → M → S → L 升级，L 能打穿钢墙，阵亡回到 N。B 提供护盾，R 加命，红鹰炸弹清场。",
+  "controls": [
+    {
+      "player": "1P",
+      "label": "八向移动 / 瞄准",
+      "keys": [
+        "W",
+        "A",
+        "S",
+        "D"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "射击（按住连发）",
+      "keys": [
+        "J",
+        "K"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "开始 / 暂停",
+      "keys": [
+        "Enter"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "选择人数",
+      "keys": [
+        "ShiftLeft"
+      ]
+    },
+    {
+      "player": "2P",
+      "label": "八向移动 / 瞄准",
+      "keys": [
+        "ArrowUp",
+        "ArrowLeft",
+        "ArrowDown",
+        "ArrowRight"
+      ]
+    },
+    {
+      "player": "2P",
+      "label": "射击（按住连发）",
+      "keys": [
+        "Numpad2",
+        "Numpad3"
+      ]
+    },
+    {
+      "player": "2P",
+      "label": "开始",
+      "keys": [
+        "Numpad9"
+      ]
+    },
+    {
+      "player": "2P",
+      "label": "选择",
+      "keys": [
+        "Numpad8"
+      ]
+    }
+  ],
+  "controllerBindings": [
+    {
+      "port": 0,
+      "Up": [
+        "KeyW"
+      ],
+      "Down": [
+        "KeyS"
+      ],
+      "Left": [
+        "KeyA"
+      ],
+      "Right": [
+        "KeyD"
+      ],
+      "B": [
+        "KeyJ"
+      ],
+      "A": [
+        "KeyK"
+      ],
+      "Start": [
+        "Enter"
+      ],
+      "Select": [
+        "ShiftLeft"
+      ]
+    },
+    {
+      "port": 1,
+      "Up": [
+        "ArrowUp"
+      ],
+      "Down": [
+        "ArrowDown"
+      ],
+      "Left": [
+        "ArrowLeft"
+      ],
+      "Right": [
+        "ArrowRight"
+      ],
+      "B": [
+        "Numpad2"
+      ],
+      "A": [
+        "Numpad3"
+      ],
+      "Start": [
+        "Numpad9"
+      ],
+      "Select": [
+        "Numpad8"
+      ]
+    }
+  ],
+  "touchControls": [
+    {
+      "player": "1P",
+      "label": "八向移动 / 瞄准",
+      "keys": [
+        "W",
+        "A",
+        "S",
+        "D"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "射击（按住连发）",
+      "keys": [
+        "J",
+        "K"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "开始 / 暂停",
+      "keys": [
+        "Enter"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "选择人数",
+      "keys": [
+        "ShiftLeft"
+      ]
+    }
+  ],
+  "schemaVersion": 1,
+  "rom": "game.nes",
+  "romSha256": "5057efe7cc50e68f6f87ecf71eeccf3c1e8bc96469585f87901a570ee7a2e6e6",
+  "lua": "game.df95dc9e8adb.lua",
+  "sourceSha256": "d365f04b2a3b17fc3bd8e472f214277a85cf8f0e52b4868e5e6bf3371d4756d1",
+  "outputSha256": "df95dc9e8adb0a7a1032a385156424d566b902df985f3e44ccd85288eb674ff3",
+  "obfuscation": {
+    "tool": "nes-hack-lua-obfuscate",
+    "version": "1.0.0",
+    "profile": "local-rename-v1",
+    "seed": "deterministic"
+  },
+  "sharedVersion": "61cdecf44155",
+  "touchLabels": {
+    "a": "射击",
+    "b": "射击"
+  },
+  "en": {
+    "title": "Battle City · Super C Frenzy",
+    "subtitle": "Eight-way fire · 40 tanks per stage",
+    "description": "Defend the base as a Super C commando. Tanks pour in from six spawn points, replacing fallen enemies to keep up to six in play.",
+    "note": "Use Left Shift to choose players and Enter to start. Turn on Num Lock for 2P. E shows enemies left. Your shots can destroy your base.\nShoot flashing red tanks and flying crates, then collect their drops. Stars upgrade your gun from N to M, S and finally L. Only L breaks steel. Death resets you to N. B gives a shield, R adds a life and the eagle bomb clears the screen.",
+    "controls": [
+      "Move / Aim in 8 directions",
+      "Fire (hold for rapid fire)",
+      "Start / Pause",
+      "Player count",
+      "Move / Aim in 8 directions",
+      "Fire (hold for rapid fire)",
+      "Start",
+      "Select"
+    ],
+    "touchControls": [
+      "Move / Aim in 8 directions",
+      "Fire (hold for rapid fire)",
+      "Start / Pause",
+      "Player count"
+    ],
+    "family": "Battle City",
+    "touchLabels": {
+      "a": "Fire",
+      "b": "Fire"
+    }
+  }
+}

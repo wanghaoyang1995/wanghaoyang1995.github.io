@@ -1,0 +1,138 @@
+{
+  "id": "gng-green-beret",
+  "version": "0.1.2",
+  "title": "魔界村-绿色兵团版",
+  "family": "魔界村",
+  "subtitle": "刺刀近战 · 空中反击",
+  "description": "带着刺刀和手枪闯魔界村，跃过僵尸后转身反刺，再用手雷、燃烧瓶和火箭筒开路。",
+  "note": "装备刺刀时按 J 近刺，按住 W 再按 J 拔枪射击。捡到手枪后直接按 J 开火。每次攻击都要松开再按。\n起跳方向决定落点，空中可以转身攻击。蓝衣表示有护甲，变成红衣后再中一击就会阵亡，捡盔甲可恢复。\n火箭筒能抵消部分敌弹。遇到需要十字盾才能通过的关卡，带上火箭筒即可。",
+  "controls": [
+    {
+      "player": "1P",
+      "label": "左右移动",
+      "keys": [
+        "A",
+        "D"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "爬梯",
+      "keys": [
+        "W",
+        "S"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "攻击",
+      "keys": [
+        "J"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "跳跃",
+      "keys": [
+        "K"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "装备刺刀时拔枪射击",
+      "keys": [
+        "W",
+        "J"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "卧倒攻击",
+      "keys": [
+        "S",
+        "J"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "开始 / 暂停",
+      "keys": [
+        "Enter"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "选择",
+      "keys": [
+        "ShiftLeft"
+      ]
+    }
+  ],
+  "controllerBindings": [
+    {
+      "port": 0,
+      "Up": [
+        "KeyW"
+      ],
+      "Down": [
+        "KeyS"
+      ],
+      "Left": [
+        "KeyA"
+      ],
+      "Right": [
+        "KeyD"
+      ],
+      "B": [
+        "KeyJ"
+      ],
+      "A": [
+        "KeyK"
+      ],
+      "Select": [
+        "ShiftLeft"
+      ],
+      "Start": [
+        "Enter"
+      ]
+    }
+  ],
+  "schemaVersion": 1,
+  "rom": "game.nes",
+  "romSha256": "fbd02d2c92b623e23b08cd56c4a1960cbe2d3a24314a7a086a9e5688e1decd08",
+  "lua": "game.14fb8969da60.lua",
+  "sourceSha256": "7dc111089e0bb1e028d57979bccde18e98e85d233ad2d3bdb614f8af75f4832b",
+  "outputSha256": "14fb8969da608bf6b74c60a88172be1a1dada693741c50371424e84dab8577cd",
+  "obfuscation": {
+    "tool": "nes-hack-lua-obfuscate",
+    "version": "1.0.0",
+    "profile": "local-rename-v1",
+    "seed": "deterministic"
+  },
+  "sharedVersion": "61cdecf44155",
+  "touchLabels": {
+    "a": "跳跃",
+    "b": "攻击"
+  },
+  "en": {
+    "title": "Ghosts ’n Goblins · Green Beret",
+    "subtitle": "Bayonet combat · Midair counters",
+    "description": "Leap over zombies and turn to strike with your bayonet. Pick up grenades, Molotov cocktails and a rocket launcher to clear a path.",
+    "note": "With the bayonet, tap J to stab or hold W and tap J to fire. Once you pick up the pistol, J alone fires. Release J between attacks.\nYou can turn in midair to strike behind you, but takeoff direction fixes your landing spot. Blue means armored. In red, one more hit is fatal. Collect armor to recover.\nThe rocket launcher blocks some shots and lets you pass the stage that requires the cross shield.",
+    "controls": [
+      "Move left / right",
+      "Climb ladders",
+      "Attack",
+      "Jump",
+      "Fire pistol with bayonet equipped",
+      "Attack while prone",
+      "Start / Pause",
+      "Select"
+    ],
+    "family": "Ghosts ’n Goblins",
+    "touchLabels": {
+      "a": "Jump",
+      "b": "Attack"
+    }
+  }
+}

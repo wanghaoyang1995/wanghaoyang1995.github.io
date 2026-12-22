@@ -1,0 +1,164 @@
+{
+  "id": "ninja-gaiden2-superc",
+  "version": "0.1.5",
+  "title": "忍者龙剑传2·魂斗罗2版",
+  "family": "忍者龙剑传",
+  "subtitle": "影子分身 · 多向齐射",
+  "description": "召唤两道影子，用同一把枪向不同方向射击。转身时试试让分身掩护后方。",
+  "note": "按回车开始或暂停。抓墙后按反方向＋K 蹬离。按 W、S 沿墙上下移动。用枪击破道具容器，再接住掉落的物品。\n左 Shift＋J 挥刀。装备忍术并有足够忍力时，按左 Shift＋W＋J 发动。分身道具附带 S。最多两道影子一起开火，各自保留左右朝向，跟随本体向上或向下瞄准。\nM 机枪按住 J 连射。S 为五向散弹，L 为激光，F 按住 J 半秒再松开可打出蓄力火球。R 提高弹速。B 提供约 8.5 秒防护，衣服在红色与青色间交替。小心落穴。",
+  "controls": [
+    {
+      "player": "1P",
+      "label": "移动与瞄准",
+      "keys": [
+        "W",
+        "A",
+        "S",
+        "D"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "方向键也可操作",
+      "keys": [
+        "ArrowUp",
+        "ArrowLeft",
+        "ArrowDown",
+        "ArrowRight"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "射击",
+      "keys": [
+        "J"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "跳跃",
+      "keys": [
+        "K"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "连射",
+      "keys": [
+        "U"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "连跳",
+      "keys": [
+        "I"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "开始 / 暂停",
+      "keys": [
+        "Enter"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "挥刀",
+      "keys": [
+        "ShiftLeft",
+        "J"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "忍术",
+      "keys": [
+        "ShiftLeft",
+        "W",
+        "J"
+      ]
+    }
+  ],
+  "controllerBindings": [
+    {
+      "port": 0,
+      "Up": [
+        "KeyW",
+        "ArrowUp"
+      ],
+      "Down": [
+        "KeyS",
+        "ArrowDown"
+      ],
+      "Left": [
+        "KeyA",
+        "ArrowLeft"
+      ],
+      "Right": [
+        "KeyD",
+        "ArrowRight"
+      ],
+      "B": [
+        "KeyJ"
+      ],
+      "A": [
+        "KeyK"
+      ],
+      "TurboB": [
+        "KeyU"
+      ],
+      "TurboA": [
+        "KeyI"
+      ],
+      "Select": [
+        "ShiftLeft"
+      ],
+      "Start": [
+        "Enter"
+      ]
+    }
+  ],
+  "schemaVersion": 1,
+  "rom": "game.nes",
+  "romSha256": "289cc703bdd1b26c4bb2d28e50f3e526427e90fea16344230942cf2595eaf9a6",
+  "lua": "game.c702fe0d6ba6.lua",
+  "sourceSha256": "c702fe0d6ba698e8045f232350d7a84ac08efaaf92325c1f4cd55e11583bc1cd",
+  "outputSha256": "c702fe0d6ba698e8045f232350d7a84ac08efaaf92325c1f4cd55e11583bc1cd",
+  "desktopSourceSha256": "c702fe0d6ba698e8045f232350d7a84ac08efaaf92325c1f4cd55e11583bc1cd",
+  "sharedVersion": "e52a65a6d728",
+  "touchLabels": {
+    "a": "跳跃",
+    "b": "射击",
+    "turbo-b": "连射",
+    "turbo-a": "连跳",
+    "combo-1": "挥刀",
+    "combo-2": "忍术"
+  },
+  "en": {
+    "title": "Ninja Gaiden II · Super Contra",
+    "subtitle": "Shadow clones · Crossfire",
+    "description": "Call up two shadows that fire your current weapon. Turn around and let the shadows cover your back.",
+    "note": "Press Enter to start or pause. Press away from a wall and tap K to jump off. Climb with W and S. Shoot item containers and catch the drops.\nPress Left Shift + J to slash. With an art equipped and enough energy, press Left Shift + W + J to use it. A shadow pickup also grants S. Up to two shadows shoot with you, keeping their own facing while copying your vertical aim.\nHold J to fire the M machine gun. S fires a five-way spread and L fires a laser. With F, hold J for half a second and release for a charged fireball. R increases bullet speed. B protects you for about 8.5 seconds as your clothes alternate between red and cyan. Watch out for pits.",
+    "controls": [
+      "Move and aim",
+      "Alternate directions",
+      "Fire",
+      "Jump",
+      "Turbo fire",
+      "Turbo jump",
+      "Start / Pause",
+      "Slash",
+      "Ninja art"
+    ],
+    "family": "Ninja Gaiden",
+    "touchLabels": {
+      "a": "Jump",
+      "b": "Fire",
+      "turbo-a": "TA",
+      "turbo-b": "TB",
+      "combo-1": "Slash",
+      "combo-2": "Ninja art"
+    }
+  }
+}

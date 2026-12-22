@@ -1,0 +1,256 @@
+{
+  "id": "battlecity-enhanced",
+  "version": "0.1.2",
+  "title": "坦克大战原版增强版",
+  "subtitle": "自选战场参数 · 五束散射",
+  "description": "自己调节坦克速度和敌军增援节奏，守住基地，收集四颗星解锁五束散射。",
+  "note": "开场用上下键选择项目，左右键调整。可设置敌我移速、弹速、敌军数量、增援间隔和出生点数量。按射击键或 Enter 确认，松开后用左 Shift 选人数，按 Enter 开始。2P 请开启 Num Lock。\n每颗星升一级，4 级可发射五束散弹。阵亡回到 0 级。锁定等级后，两人拾星或阵亡都保持选定等级。",
+  "controls": [
+    {
+      "player": "1P",
+      "label": "移动 / 调整设置",
+      "keys": [
+        "W",
+        "A",
+        "S",
+        "D"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "射击 / 确认设置",
+      "keys": [
+        "J",
+        "K"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "连射",
+      "keys": [
+        "U",
+        "I"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "开始 / 暂停 / 确认设置",
+      "keys": [
+        "Enter"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "选择人数",
+      "keys": [
+        "ShiftLeft"
+      ]
+    },
+    {
+      "player": "2P",
+      "label": "移动 / 调整设置",
+      "keys": [
+        "ArrowUp",
+        "ArrowLeft",
+        "ArrowDown",
+        "ArrowRight"
+      ]
+    },
+    {
+      "player": "2P",
+      "label": "射击 / 确认设置",
+      "keys": [
+        "Numpad2",
+        "Numpad3"
+      ]
+    },
+    {
+      "player": "2P",
+      "label": "连射",
+      "keys": [
+        "Numpad5",
+        "Numpad6"
+      ]
+    },
+    {
+      "player": "2P",
+      "label": "开始 / 暂停 / 确认设置",
+      "keys": [
+        "Numpad9"
+      ]
+    },
+    {
+      "player": "2P",
+      "label": "选择",
+      "keys": [
+        "Numpad8"
+      ]
+    }
+  ],
+  "controllerBindings": [
+    {
+      "port": 0,
+      "Up": [
+        "KeyW"
+      ],
+      "Down": [
+        "KeyS"
+      ],
+      "Left": [
+        "KeyA"
+      ],
+      "Right": [
+        "KeyD"
+      ],
+      "B": [
+        "KeyJ"
+      ],
+      "A": [
+        "KeyK"
+      ],
+      "TurboB": [
+        "KeyU"
+      ],
+      "TurboA": [
+        "KeyI"
+      ],
+      "Start": [
+        "Enter"
+      ],
+      "Select": [
+        "ShiftLeft"
+      ]
+    },
+    {
+      "port": 1,
+      "Up": [
+        "ArrowUp"
+      ],
+      "Down": [
+        "ArrowDown"
+      ],
+      "Left": [
+        "ArrowLeft"
+      ],
+      "Right": [
+        "ArrowRight"
+      ],
+      "B": [
+        "Numpad2"
+      ],
+      "A": [
+        "Numpad3"
+      ],
+      "TurboB": [
+        "Numpad5"
+      ],
+      "TurboA": [
+        "Numpad6"
+      ],
+      "Start": [
+        "Numpad9"
+      ],
+      "Select": [
+        "Numpad8"
+      ]
+    }
+  ],
+  "touchControls": [
+    {
+      "player": "1P",
+      "label": "移动 / 调整设置",
+      "keys": [
+        "W",
+        "A",
+        "S",
+        "D"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "射击 / 确认设置",
+      "keys": [
+        "J",
+        "K"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "连射",
+      "keys": [
+        "U",
+        "I"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "开始 / 暂停 / 确认设置",
+      "keys": [
+        "Enter"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "选择人数",
+      "keys": [
+        "ShiftLeft"
+      ]
+    }
+  ],
+  "schemaVersion": 1,
+  "rom": "game.nes",
+  "romSha256": "5057efe7cc50e68f6f87ecf71eeccf3c1e8bc96469585f87901a570ee7a2e6e6",
+  "lua": "game.6dfe5956392b.lua",
+  "sourceSha256": "7f7cf356750022ce5b949f70eb761fead836b5cd00236043bdbb85330240c76e",
+  "outputSha256": "6dfe5956392b6bf0ffa36dfa65d169edafea4c1267169f9775146fb2a92989c9",
+  "obfuscation": {
+    "tool": "nes-hack-lua-obfuscate",
+    "version": "1.0.0",
+    "profile": "local-rename-v1",
+    "seed": "deterministic"
+  },
+  "sharedVersion": "61cdecf44155",
+  "configuration": {
+    "mode": "startup-menu",
+    "initialValues": "built-in defaults",
+    "externalFileRead": false
+  },
+  "touchLabels": {
+    "a": "射击",
+    "b": "射击",
+    "turbo-b": "连射",
+    "turbo-a": "连射"
+  },
+  "en": {
+    "title": "Battle City · Enhanced",
+    "subtitle": "Custom battles · Five-way spread",
+    "description": "Set tank speeds and the pace of reinforcements, defend your base and collect four stars to fire a five-way spread.",
+    "note": "Pick settings with Up / Down and adjust with Left / Right. Set tank and shell speeds, enemy count, spawn points and reinforcement delays. Press and release Fire or Enter. Choose players with Left Shift and press Enter. Turn on Num Lock for 2P.\nEach star adds one level. Level 4 gives five-way fire. Death resets you to level 0. A locked level stays fixed for both players.",
+    "controls": [
+      "Move / Adjust settings",
+      "Fire / Confirm settings",
+      "Rapid fire",
+      "Start / Pause / Confirm settings",
+      "Player count",
+      "Move / Adjust settings",
+      "Fire / Confirm settings",
+      "Rapid fire",
+      "Start / Pause / Confirm settings",
+      "Select"
+    ],
+    "touchControls": [
+      "Move / Adjust settings",
+      "Fire / Confirm settings",
+      "Rapid fire",
+      "Start / Pause / Confirm settings",
+      "Player count"
+    ],
+    "family": "Battle City",
+    "touchLabels": {
+      "a": "Fire",
+      "b": "Fire",
+      "turbo-b": "Auto",
+      "turbo-a": "Auto"
+    }
+  }
+}

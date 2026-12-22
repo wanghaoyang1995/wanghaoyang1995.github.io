@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Home Page on WHY的博客空间</title><link>https://wanghaoyang1995.github.io/</link><description>Recent content in Home Page on WHY的博客空间</description><generator>Hugo</generator><language>zh-CN</language><lastBuildDate>Sun, 20 Dec 2026 01:20:00 +0800</lastBuildDate><atom:link href="https://wanghaoyang1995.github.io/index.xml" rel="self" type="application/rss+xml"/><item><title>站点等待重建</title><link>https://wanghaoyang1995.github.io/posts/site-rebuild/</link><pubDate>Sun, 20 Dec 2026 01:20:00 +0800</pubDate><guid>https://wanghaoyang1995.github.io/posts/site-rebuild/</guid><description>作者把他以前写的垃圾清空了&amp;hellip;</description></item><item><title>KeKe Scraper</title><link>https://wanghaoyang1995.github.io/tools/keke_scraper/</link><pubDate>Tue, 24 Dec 2024 22:07:26 +0800</pubDate><guid>https://wanghaoyang1995.github.io/tools/keke_scraper/</guid><description>KeKe Scraper</description></item><item><title>照片墙</title><link>https://wanghaoyang1995.github.io/gallery/</link><pubDate>Tue, 10 Dec 2024 12:47:00 +0800</pubDate><guid>https://wanghaoyang1995.github.io/gallery/</guid><description>&lt;h3 id="还没有开发完成">还没有开发完成&amp;hellip;&lt;/h3></description></item><item><title>关于</title><link>https://wanghaoyang1995.github.io/about/</link><pubDate>Mon, 09 Dec 2024 22:41:10 +0800</pubDate><guid>https://wanghaoyang1995.github.io/about/</guid><description>&lt;h3 id="本站点">本站点&lt;/h3>
+&lt;p>本站是一个纯静态个人博客网站，页面托管在
+
+
+&lt;a href="https://pages.github.com/"
+ class="external-link"
+ target="_blank" rel="noopener noreferrer">
+ &lt;em>Github Pages&lt;/em>
+&lt;/a>
+。&lt;/p>
+&lt;p>项目基于静态网站构建工具
+
+
+&lt;a href="https://gohugo.io/"
+ class="external-link"
+ target="_blank" rel="noopener noreferrer">
+ &lt;em>Hugo&lt;/em>
+&lt;/a>
+开发，UI元素库使用
+
+
+&lt;a href="https://layui.dev/"
+ class="external-link"
+ target="_blank" rel="noopener noreferrer">
+ &lt;em>Layui&lt;/em>
+&lt;/a>
+，页面布局参考了主题
+
+
+&lt;a href="https://github.com/Vimux/Mainroad"
+ class="external-link"
+ target="_blank" rel="noopener noreferrer">
+ &lt;em>Mainroad&lt;/em>
+&lt;/a>
+，评论功能使用了
+
+
+&lt;a href="https://github.com/giscus/giscus"
+ class="external-link"
+ target="_blank" rel="noopener noreferrer">
+ &lt;em>Giscus&lt;/em>
+&lt;/a>
+扩展。&lt;/p></description></item><item><title>Posts Day Mark</title><link>https://wanghaoyang1995.github.io/post_day_mark.json</link><pubDate>Sun, 08 Dec 2024 21:43:00 +0800</pubDate><guid>https://wanghaoyang1995.github.io/post_day_mark.json</guid><description/></item><item><title>Posts Date Index</title><link>https://wanghaoyang1995.github.io/year_month_index.json</link><pubDate>Sun, 08 Dec 2024 21:15:00 +0800</pubDate><guid>https://wanghaoyang1995.github.io/year_month_index.json</guid><description/></item><item><title>Search Index</title><link>https://wanghaoyang1995.github.io/search_index.json</link><pubDate>Thu, 05 Dec 2024 16:43:00 +0800</pubDate><guid>https://wanghaoyang1995.github.io/search_index.json</guid><description/></item></channel></rss>

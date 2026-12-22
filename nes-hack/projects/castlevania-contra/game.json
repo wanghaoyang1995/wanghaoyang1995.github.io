@@ -1,0 +1,113 @@
+{
+  "id": "castlevania-contra",
+  "version": "0.1.2",
+  "title": "恶魔城1-魂斗罗版",
+  "family": "恶魔城",
+  "subtitle": "八向射击 · 红心补弹",
+  "description": "用魂斗罗的八向火力闯入恶魔城，每格血就是一条命。收集红心，给机枪、散弹枪或激光枪补弹。",
+  "note": "左 Shift 切换无限弹药的 N 枪和最后拾取的 M、S 或 L 枪。拾枪时弹药不足 30 发会补至 30 发。弹药耗尽自动切回 N。\n小红心补 10 发，大红心补 20 发，最多 99 发。每组散弹或每束激光只耗 1 发。\nR 提高当前枪的弹速。两把枪可分别强化，拾取任何 M、S 或 L 都会清除两把枪的强化。B 暂时无敌。阵亡保留枪械、弹药和强化。",
+  "controls": [
+    {
+      "player": "1P",
+      "label": "移动 / 瞄准 / 上下楼梯",
+      "keys": [
+        "W",
+        "A",
+        "S",
+        "D"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "射击",
+      "keys": [
+        "J"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "跳跃",
+      "keys": [
+        "K"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "切换 N 枪与拾取的枪",
+      "keys": [
+        "ShiftLeft"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "开始 / 暂停",
+      "keys": [
+        "Enter"
+      ]
+    }
+  ],
+  "controllerBindings": [
+    {
+      "port": 0,
+      "Up": [
+        "KeyW"
+      ],
+      "Down": [
+        "KeyS"
+      ],
+      "Left": [
+        "KeyA"
+      ],
+      "Right": [
+        "KeyD"
+      ],
+      "B": [
+        "KeyJ"
+      ],
+      "A": [
+        "KeyK"
+      ],
+      "Select": [
+        "ShiftLeft"
+      ],
+      "Start": [
+        "Enter"
+      ]
+    }
+  ],
+  "schemaVersion": 1,
+  "rom": "game.nes",
+  "romSha256": "cfae7f26fc382d2619f21090fe07b17e62104576d490a9e12ffdd50568eba73e",
+  "lua": "game.50913da96667.lua",
+  "sourceSha256": "a50ce5024597ed8352b59c0b02d580d71993a173f547a78717ca5520a2bfb9b2",
+  "outputSha256": "50913da966678856624f686aeeb87f15c79ab1a3bdefd19ee99534d88c977df9",
+  "obfuscation": {
+    "tool": "nes-hack-lua-obfuscate",
+    "version": "1.0.0",
+    "profile": "local-rename-v1",
+    "seed": "deterministic"
+  },
+  "sharedVersion": "61cdecf44155",
+  "touchLabels": {
+    "a": "跳跃",
+    "b": "射击"
+  },
+  "en": {
+    "title": "Castlevania · Contra",
+    "subtitle": "Eight-way fire · Hearts for ammo",
+    "description": "Storm the castle with Contra’s eight-way arsenal. Each health segment is a life, and hearts supply ammo for machine guns, spread shots and lasers.",
+    "note": "Left Shift swaps between N with unlimited ammo and your latest M, S or L gun. Gun pickups bring ammo up to at least 30. At zero, you switch back to N.\nSmall hearts add 10 rounds and large hearts add 20, up to 99. Each spread or laser beam costs one round.\nR speeds up the current gun’s shots. Picking up M, S or L clears both guns’ boosts. B grants brief invincibility. Death preserves guns, ammo and boosts.",
+    "controls": [
+      "Move / Aim / Use stairs",
+      "Fire",
+      "Jump",
+      "Switch guns",
+      "Start / Pause"
+    ],
+    "family": "Castlevania",
+    "touchLabels": {
+      "a": "Jump",
+      "b": "Fire"
+    }
+  }
+}

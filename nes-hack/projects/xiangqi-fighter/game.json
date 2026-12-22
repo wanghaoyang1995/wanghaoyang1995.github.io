@@ -1,0 +1,202 @@
+{
+  "id": "xiangqi-fighter",
+  "version": "0.1.0",
+  "title": "中国象棋·格斗版",
+  "subtitle": "象棋对弈 · 三局两胜枪战",
+  "description": "轮到你走棋时，可以让出一回合发起枪战。借棋子掩护，先赢两局就赢下整盘棋。",
+  "note": "1P 按 K 确认。选 VS 双人对弈，选难度与电脑对弈。2P 请开启 Num Lock。\n轮到自己时按 Select + B 发起决斗。对手用相同组合键应战，直接走棋则拒绝。电脑有一半概率应战。\n决斗时可在全屏移动，向八个方向射击。棋子能挡人挡弹，中一枪就输掉这一小局。",
+  "controls": [
+    {
+      "player": "1P",
+      "label": "移动 / 瞄准",
+      "keys": [
+        "W",
+        "A",
+        "S",
+        "D"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "确认 / 选子 / 落子",
+      "keys": [
+        "K"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "射击（B）",
+      "keys": [
+        "J"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "选择（Select）",
+      "keys": [
+        "ShiftLeft"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "邀请 / 接受决斗",
+      "keys": [
+        "ShiftLeft",
+        "J"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "开始",
+      "keys": [
+        "Enter"
+      ]
+    },
+    {
+      "player": "2P",
+      "label": "移动 / 瞄准",
+      "keys": [
+        "ArrowUp",
+        "ArrowLeft",
+        "ArrowDown",
+        "ArrowRight"
+      ]
+    },
+    {
+      "player": "2P",
+      "label": "选子 / 落子",
+      "keys": [
+        "Numpad2"
+      ]
+    },
+    {
+      "player": "2P",
+      "label": "射击（B）",
+      "keys": [
+        "Numpad1"
+      ]
+    },
+    {
+      "player": "2P",
+      "label": "选择（Select）",
+      "keys": [
+        "Numpad8"
+      ]
+    },
+    {
+      "player": "2P",
+      "label": "邀请 / 接受决斗",
+      "keys": [
+        "Numpad8",
+        "Numpad1"
+      ]
+    },
+    {
+      "player": "2P",
+      "label": "开始",
+      "keys": [
+        "Numpad9"
+      ]
+    }
+  ],
+  "controllerBindings": [
+    {
+      "port": 0,
+      "Up": [
+        "KeyW"
+      ],
+      "Down": [
+        "KeyS"
+      ],
+      "Left": [
+        "KeyA"
+      ],
+      "Right": [
+        "KeyD"
+      ],
+      "A": [
+        "KeyK"
+      ],
+      "B": [
+        "KeyJ"
+      ],
+      "Select": [
+        "ShiftLeft"
+      ],
+      "Start": [
+        "Enter"
+      ]
+    },
+    {
+      "port": 1,
+      "Up": [
+        "ArrowUp"
+      ],
+      "Down": [
+        "ArrowDown"
+      ],
+      "Left": [
+        "ArrowLeft"
+      ],
+      "Right": [
+        "ArrowRight"
+      ],
+      "A": [
+        "Numpad2"
+      ],
+      "B": [
+        "Numpad1"
+      ],
+      "Select": [
+        "Numpad8"
+      ],
+      "Start": [
+        "Numpad9"
+      ]
+    }
+  ],
+  "schemaVersion": 1,
+  "rom": "game.nes",
+  "romSha256": "f2a8aadfba05ed8566d3ec54285aca9ee2bb9408658e2a67f0cdea3aa1969f9b",
+  "lua": "game.1160cf0ce9da.lua",
+  "sourceSha256": "084469cc0ac49529abd3cedbdcd10817826118aab7a0b7dd7323fb459618b449",
+  "outputSha256": "1160cf0ce9da592a6d709734f6357d7127554eb3bb350a5f22899235289caa4e",
+  "obfuscation": {
+    "tool": "nes-hack-lua-obfuscate",
+    "version": "1.0.0",
+    "profile": "local-rename-v1",
+    "seed": "deterministic"
+  },
+  "sharedVersion": "61cdecf44155",
+  "touchLabels": {
+    "a": "确认",
+    "b": "射击",
+    "combo-1": "决斗"
+  },
+  "en": {
+    "title": "Xiangqi Showdown",
+    "subtitle": "Chinese chess · Best-of-three duels",
+    "description": "Give up a turn to challenge your opponent to a shootout. Take cover behind the pieces and win two rounds to claim the match.",
+    "note": "1P presses K to confirm. Choose VS for two players or a difficulty to face the computer. Turn on Num Lock for 2P.\nOn your turn, press Select + B to challenge. Your opponent can use the same combo to accept or move a piece to decline. The computer accepts half the time.\nMove anywhere on screen and fire in eight directions. Pieces block movement and bullets. One hit costs you the round.",
+    "controls": [
+      "Move / Aim",
+      "Confirm / Pick up or move a piece",
+      "Fire (B)",
+      "Select",
+      "Challenge / Accept",
+      "Start",
+      "Move / Aim",
+      "Pick up or move a piece",
+      "Fire (B)",
+      "Select",
+      "Challenge / Accept",
+      "Start"
+    ],
+    "family": "Xiangqi",
+    "touchLabels": {
+      "a": "OK",
+      "b": "Fire",
+      "combo-1": "Duel"
+    }
+  }
+}

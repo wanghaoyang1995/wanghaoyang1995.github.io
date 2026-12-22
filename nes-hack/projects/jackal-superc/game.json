@@ -1,0 +1,168 @@
+{
+  "id": "jackal-superc",
+  "version": "0.1.1",
+  "title": "赤色要塞·魂斗罗版",
+  "subtitle": "步兵突袭 · 四种枪械 · 营救战俘",
+  "description": "操控魂斗罗士兵突入敌营，用手雷或火箭炸开建筑，营救战俘升级火力。",
+  "note": "按住射击键朝移动方向连续开火。按选择键依次切换 N 普通弹、M 机枪、S 五向散弹和 L 激光。\n双人游戏时，2P 请开启 Num Lock。用完命数后，同时按射击和重武器键，可向还有余命的同伴借一命。",
+  "controls": [
+    {
+      "player": "1P",
+      "label": "移动 / 瞄准",
+      "keys": [
+        "W",
+        "A",
+        "S",
+        "D"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "射击 / 重武器",
+      "keys": [
+        "J",
+        "K"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "开始 / 暂停",
+      "keys": [
+        "Enter"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "选择人数 / 切枪",
+      "keys": [
+        "ShiftLeft"
+      ]
+    },
+    {
+      "player": "2P",
+      "label": "移动 / 瞄准",
+      "keys": [
+        "ArrowUp",
+        "ArrowLeft",
+        "ArrowDown",
+        "ArrowRight"
+      ]
+    },
+    {
+      "player": "2P",
+      "label": "射击 / 重武器",
+      "keys": [
+        "Numpad2",
+        "Numpad3"
+      ]
+    },
+    {
+      "player": "2P",
+      "label": "开始",
+      "keys": [
+        "Numpad9"
+      ]
+    },
+    {
+      "player": "2P",
+      "label": "选择 / 切枪",
+      "keys": [
+        "Numpad8"
+      ]
+    }
+  ],
+  "controllerBindings": [
+    {
+      "port": 0,
+      "Up": [
+        "KeyW"
+      ],
+      "Down": [
+        "KeyS"
+      ],
+      "Left": [
+        "KeyA"
+      ],
+      "Right": [
+        "KeyD"
+      ],
+      "B": [
+        "KeyJ"
+      ],
+      "A": [
+        "KeyK"
+      ],
+      "Start": [
+        "Enter"
+      ],
+      "Select": [
+        "ShiftLeft"
+      ]
+    },
+    {
+      "port": 1,
+      "Up": [
+        "ArrowUp"
+      ],
+      "Down": [
+        "ArrowDown"
+      ],
+      "Left": [
+        "ArrowLeft"
+      ],
+      "Right": [
+        "ArrowRight"
+      ],
+      "B": [
+        "Numpad2"
+      ],
+      "A": [
+        "Numpad3"
+      ],
+      "Start": [
+        "Numpad9"
+      ],
+      "Select": [
+        "Numpad8"
+      ]
+    }
+  ],
+  "schemaVersion": 1,
+  "rom": "game.nes",
+  "romSha256": "97e0e7d84ce6cca3fd3ec5eabb3fa00252de54f1354156ca2b95b95a39237373",
+  "lua": "game.11e1143bc17e.lua",
+  "sourceSha256": "bfd597e051aee6270832db742434aa375fffa14f34fb88cd6e71c0d94319ec64",
+  "outputSha256": "11e1143bc17e5c4178c144d709eb808fb0fb4ccf53e7ca6614ce30d16101a182",
+  "obfuscation": {
+    "tool": "nes-hack-lua-obfuscate",
+    "version": "1.0.0",
+    "profile": "local-rename-v1",
+    "seed": "deterministic"
+  },
+  "sharedVersion": "61cdecf44155",
+  "touchLabels": {
+    "a": "重武器",
+    "b": "射击"
+  },
+  "en": {
+    "title": "Jackal · Contra Edition",
+    "subtitle": "Infantry raids · Four guns · Rescue missions",
+    "description": "Lead Contra commandos into enemy camps. Blast buildings open with grenades or rockets and rescue prisoners to upgrade your gun.",
+    "note": "Hold Fire to shoot in the direction you move. Press Select to cycle through the standard gun (N), machine gun (M), five-way spread (S) and laser (L).\nTurn on Num Lock for 2P. If you run out of lives in co-op, press Fire and Heavy Weapon together to borrow a spare life from your partner.",
+    "controls": [
+      "Move / Aim",
+      "Fire / Heavy weapon",
+      "Start / Pause",
+      "Player count / Switch gun",
+      "Move / Aim",
+      "Fire / Heavy weapon",
+      "Start",
+      "Select / Switch gun"
+    ],
+    "family": "Jackal",
+    "touchLabels": {
+      "a": "Heavy",
+      "b": "Fire"
+    }
+  }
+}

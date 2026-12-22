@@ -1,0 +1,158 @@
+{
+  "id": "mario-multiverse",
+  "version": "0.1.1",
+  "title": "超级马里奥多合一",
+  "subtitle": "六角色切换 · 共享武器等级",
+  "note": "左 Shift + J 依次切换马里奥、魂斗罗、坦克、直升机、吉普和战机。蘑菇和花提升等级，切换时保留等级。火焰马里奥再升级可发射双火球。\n马里奥从下方顶开问号砖，其余角色开枪触发。三星坦克能击碎硬墙，受击一次退回初级。魂斗罗、直升机、吉普和战机受击即死。\n魂斗罗用 N、S 弹时点按 J 或按住 U，M、L 弹可按住 J。单按「下」伏地，边走边按「下 + 攻击」可斜向下开火。\n直升机按 J 同时向前和斜下射击，按 J + K 改为斜下和正下射击。吉普按 W 将炮塔转向后方，按 S 转回前方。",
+  "controls": [
+    {
+      "player": "1P",
+      "label": "移动 / 瞄准 / 转炮塔",
+      "keys": [
+        "W",
+        "A",
+        "S",
+        "D"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "攻击 / 马里奥加速",
+      "keys": [
+        "J"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "跳跃 / 调整直升机射向",
+      "keys": [
+        "K"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "连射",
+      "keys": [
+        "U"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "地面角色连跳",
+      "keys": [
+        "I"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "开始 / 暂停",
+      "keys": [
+        "Enter"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "选择",
+      "keys": [
+        "ShiftLeft"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "切换角色",
+      "keys": [
+        "ShiftLeft",
+        "J"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "直升机俯射",
+      "keys": [
+        "J",
+        "K"
+      ]
+    }
+  ],
+  "controllerBindings": [
+    {
+      "port": 0,
+      "Up": [
+        "KeyW"
+      ],
+      "Down": [
+        "KeyS"
+      ],
+      "Left": [
+        "KeyA"
+      ],
+      "Right": [
+        "KeyD"
+      ],
+      "B": [
+        "KeyJ"
+      ],
+      "A": [
+        "KeyK"
+      ],
+      "TurboB": [
+        "KeyU"
+      ],
+      "TurboA": [
+        "KeyI"
+      ],
+      "Start": [
+        "Enter"
+      ],
+      "Select": [
+        "ShiftLeft"
+      ]
+    }
+  ],
+  "schemaVersion": 1,
+  "rom": "game.nes",
+  "romSha256": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+  "lua": "game.895842203855.lua",
+  "sourceSha256": "f14cb7f82feb2201b9efd7f4ae7b351b2bf040eb4f58dc2d01ef9ebbfc5f50b9",
+  "outputSha256": "895842203855b1ef4e8dc8f128143f776741a0c07d168e92bd9b7f78ddce1df0",
+  "obfuscation": {
+    "tool": "nes-hack-lua-obfuscate",
+    "version": "1.0.0",
+    "profile": "local-rename-v1",
+    "seed": "deterministic"
+  },
+  "sharedVersion": "61cdecf44155",
+  "description": "用马里奥顶开问号砖，换坦克轰碎硬墙，或驾驶直升机飞越深坑。",
+  "touchLabels": {
+    "a": "跳跃",
+    "b": "攻击",
+    "turbo-b": "连射",
+    "turbo-a": "连跳",
+    "combo-1": "换角色"
+  },
+  "en": {
+    "title": "Super Mario Multiverse",
+    "subtitle": "Six characters · Shared weapon level",
+    "description": "Bump question blocks as Mario, blast through walls in a tank or fly a helicopter across wide gaps.",
+    "note": "Left Shift + J cycles through Mario, the Contra soldier, tank, helicopter, jeep and fighter jet. Mushrooms and flowers raise your level, which carries over when you switch. Upgrade Fire Mario again for twin fireballs.\nMario hits question blocks from below. Everyone else shoots them. A three-star tank can break solid walls and take a hit, losing its stars. One hit costs the soldier, helicopter, jeep or jet a life.\nAs the soldier, tap J or hold U for N and S shots. Hold J for M and L. Press Down to go prone, or hold Down and fire while moving to shoot diagonally downward.\nHelicopter shots go forward and diagonally down with J, or diagonally and straight down with J + K. In the jeep, W turns the turret back and S turns it forward.",
+    "controls": [
+      "Move / Aim / Turn turret",
+      "Attack / Mario dash",
+      "Jump / Angle helicopter fire",
+      "Rapid fire",
+      "Auto-jump on land",
+      "Start / Pause",
+      "Select",
+      "Switch character",
+      "Fire downward"
+    ],
+    "family": "Super Mario Bros.",
+    "touchLabels": {
+      "a": "Jump",
+      "b": "Attack",
+      "turbo-b": "Auto",
+      "turbo-a": "Auto jump",
+      "combo-1": "Switch"
+    }
+  }
+}

@@ -1,0 +1,209 @@
+{
+  "id": "dd2-shadow-skills",
+  "version": "0.1.9",
+  "title": "双截龙2 · 气功隐身版",
+  "subtitle": "残影诱敌 · 强化气功波",
+  "description": "隐身突进，留下残影引开敌人。个人得分达到 2 万后，可消耗半格血打出强化气功波。",
+  "note": "站稳后才能发动技能。快速双击左或右，向该方向瞬移一小段。隐身约 2 秒，期间免伤，步速为平时的 1.5 倍，击中敌人立即现身。\n按住 Select，按出拳键向前发波，按踢腿键转身发波。普通波伤害 18，命中得 200 分。个人满 2 万分后自动强化，范围扩大，出招时间减半，伤害 72。每发消耗 8 点血，剩余 8 点或更少时无法发射。\n2P 请开启 Num Lock。",
+  "controls": [
+    {
+      "player": "1P",
+      "label": "移动 / 双击左或右隐身",
+      "keys": [
+        "W",
+        "A",
+        "S",
+        "D"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "向左 / 向右攻击",
+      "keys": [
+        "J",
+        "K"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "选择 / 技能组合键",
+      "keys": [
+        "ShiftLeft"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "开始 / 暂停",
+      "keys": [
+        "Enter"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "向左发气功波",
+      "keys": [
+        "ShiftLeft",
+        "J"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "向右发气功波",
+      "keys": [
+        "ShiftLeft",
+        "K"
+      ]
+    },
+    {
+      "player": "2P",
+      "label": "移动 / 双击左或右隐身",
+      "keys": [
+        "ArrowUp",
+        "ArrowLeft",
+        "ArrowDown",
+        "ArrowRight"
+      ]
+    },
+    {
+      "player": "2P",
+      "label": "向左 / 向右攻击",
+      "keys": [
+        "Numpad2",
+        "Numpad3"
+      ]
+    },
+    {
+      "player": "2P",
+      "label": "选择 / 技能组合键",
+      "keys": [
+        "Numpad8"
+      ]
+    },
+    {
+      "player": "2P",
+      "label": "开始 / 暂停",
+      "keys": [
+        "Numpad9"
+      ]
+    },
+    {
+      "player": "2P",
+      "label": "向左发气功波",
+      "keys": [
+        "Numpad8",
+        "Numpad2"
+      ]
+    },
+    {
+      "player": "2P",
+      "label": "向右发气功波",
+      "keys": [
+        "Numpad8",
+        "Numpad3"
+      ]
+    }
+  ],
+  "controllerBindings": [
+    {
+      "port": 0,
+      "Up": [
+        "KeyW"
+      ],
+      "Down": [
+        "KeyS"
+      ],
+      "Left": [
+        "KeyA"
+      ],
+      "Right": [
+        "KeyD"
+      ],
+      "B": [
+        "KeyJ"
+      ],
+      "A": [
+        "KeyK"
+      ],
+      "Select": [
+        "ShiftLeft"
+      ],
+      "Start": [
+        "Enter"
+      ]
+    },
+    {
+      "port": 1,
+      "Up": [
+        "ArrowUp"
+      ],
+      "Down": [
+        "ArrowDown"
+      ],
+      "Left": [
+        "ArrowLeft"
+      ],
+      "Right": [
+        "ArrowRight"
+      ],
+      "B": [
+        "Numpad2"
+      ],
+      "A": [
+        "Numpad3"
+      ],
+      "Select": [
+        "Numpad8"
+      ],
+      "Start": [
+        "Numpad9"
+      ]
+    }
+  ],
+  "schemaVersion": 1,
+  "rom": "game.nes",
+  "romSha256": "0d2d2bd07613848163c7e985dba66c07ca445f955bd65174578347f7e628272b",
+  "lua": "game.07f5f9fa6beb.lua",
+  "sourceSha256": "c3b65a88494354d09bce58632e408d082eb0c25f6b64b84379e4fdd742a268cc",
+  "outputSha256": "07f5f9fa6beb1180444045c8cae943a699e41f276e5f3a1adf6b29929131153c",
+  "obfuscation": {
+    "tool": "nes-hack-lua-obfuscate",
+    "version": "1.0.0",
+    "profile": "local-rename-v1",
+    "seed": "deterministic"
+  },
+  "sharedVersion": "61cdecf44155",
+  "family": "双截龙2",
+  "touchLabels": {
+    "a": "右攻",
+    "b": "左攻",
+    "combo-1": "左气功波",
+    "combo-2": "右气功波"
+  },
+  "en": {
+    "title": "Double Dragon II · Shadow Skills",
+    "subtitle": "Decoys · Powered-up energy blasts",
+    "description": "Vanish and leave a decoy behind. At 20,000 points, trade half a health segment for a stronger blast.",
+    "note": "Use both skills on the ground. Double-tap Left or Right to dash and vanish. You move at 1.5× speed and take no damage for 2 seconds or until you land a hit.\nHold Select and punch to fire ahead, or kick to turn and fire behind you. Each hit deals 18 damage and earns 200 points. At 20,000 points, blasts grow larger, charge twice as fast and deal 72 damage. Each costs 8 HP. You need more than 8 HP to fire.\nTurn on Num Lock for 2P.",
+    "controls": [
+      "Move / Double-tap left or right to vanish",
+      "Attack left / right",
+      "Select / Skill modifier",
+      "Start / Pause",
+      "Energy blast left",
+      "Energy blast right",
+      "Move / Double-tap left or right to vanish",
+      "Attack left / right",
+      "Select / Skill modifier",
+      "Start / Pause",
+      "Energy blast left",
+      "Energy blast right"
+    ],
+    "family": "Double Dragon II",
+    "touchLabels": {
+      "a": "Hit R",
+      "b": "Hit L",
+      "combo-1": "Wave L",
+      "combo-2": "Wave R"
+    }
+  }
+}

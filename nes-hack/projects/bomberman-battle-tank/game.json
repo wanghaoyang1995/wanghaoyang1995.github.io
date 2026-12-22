@@ -1,0 +1,110 @@
+{
+  "id": "bomberman-battle-tank",
+  "version": "0.1.3",
+  "title": "炸弹超人·坦克大战",
+  "family": "炸弹超人",
+  "subtitle": "炸墙找门 · 守卫老鹰基地",
+  "description": "驾驶坦克炸开迷宫，击毁闪红的敌车收集道具。清光敌人后穿过出口，别让炮弹击中基地。",
+  "note": "你可以穿过老鹰基地。敌人碰到基地，或任何一方的子弹击中它，都会立即结束游戏。敌车正面对准你时就会开火。\n闪红的敌车会掉落星星、清屏炸弹、定身时钟或护身钢盔。二星可打碎砖墙，三星还能拆内部石墙。阵亡后星级归零。\n拿到遥控器后，按 J 同时开火和引爆炸弹。射中或炸到出口会引来增援。超时出现的怪物也能用子弹消灭。",
+  "controls": [
+    {
+      "player": "1P",
+      "label": "移动",
+      "keys": [
+        "W",
+        "A",
+        "S",
+        "D",
+        "ArrowUp",
+        "ArrowLeft",
+        "ArrowDown",
+        "ArrowRight"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "射击 / 遥控引爆",
+      "keys": [
+        "J"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "放置炸弹",
+      "keys": [
+        "K"
+      ]
+    },
+    {
+      "player": "1P",
+      "label": "开始 / 暂停",
+      "keys": [
+        "Enter"
+      ]
+    }
+  ],
+  "controllerBindings": [
+    {
+      "port": 0,
+      "Up": [
+        "KeyW",
+        "ArrowUp"
+      ],
+      "Down": [
+        "KeyS",
+        "ArrowDown"
+      ],
+      "Left": [
+        "KeyA",
+        "ArrowLeft"
+      ],
+      "Right": [
+        "KeyD",
+        "ArrowRight"
+      ],
+      "B": [
+        "KeyJ"
+      ],
+      "A": [
+        "KeyK"
+      ],
+      "Start": [
+        "Enter"
+      ]
+    }
+  ],
+  "schemaVersion": 1,
+  "rom": "game.nes",
+  "romSha256": "4e57f08754a2ff7ec788245629fb70f99d4e003f66f86742566bca99c810a244",
+  "lua": "game.c160bc52f0b2.lua",
+  "sourceSha256": "97e295dda4a4c33fc5869c70e3dac88f860da70c6dea621886d3375e325a20a2",
+  "outputSha256": "c160bc52f0b20c71f7aa7d04d34500b4b37548d0189e2e989ebdcf13854e98c1",
+  "obfuscation": {
+    "tool": "nes-hack-lua-obfuscate",
+    "version": "1.0.0",
+    "profile": "local-rename-v1",
+    "seed": "deterministic"
+  },
+  "sharedVersion": "61cdecf44155",
+  "touchLabels": {
+    "a": "炸弹",
+    "b": "射击"
+  },
+  "en": {
+    "title": "Bomberman · Battle City",
+    "subtitle": "Blast through walls · Guard the eagle",
+    "description": "Drive a tank through the maze, bomb walls to uncover the exit and clear out every enemy before heading through the door.",
+    "note": "You can drive over the eagle. If an enemy touches it or any shot hits it, even your own, the game ends. Tanks fire straight ahead when lined up with you.\nFlashing red tanks drop stars, screen-clearing bombs, freeze clocks or helmets. Two stars break bricks and three break interior stone walls. Losing a life resets your stars.\nWith the remote, J fires and detonates bombs together. Hit the exit and reinforcements arrive. Shoot the monsters that appear when time runs out.",
+    "controls": [
+      "Move",
+      "Fire / Detonate remotely",
+      "Plant bomb",
+      "Start / Pause"
+    ],
+    "family": "Bomberman",
+    "touchLabels": {
+      "a": "Bomb",
+      "b": "Fire"
+    }
+  }
+}
